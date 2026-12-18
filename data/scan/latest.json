@@ -1,16 +1,16 @@
 {
- "run": "2026-12-17-run-50149734293",
- "generated_utc": "2026-12-17T20:27:09+00:00",
+ "run": "2026-12-18-run-50192149815",
+ "generated_utc": "2026-12-18T00:27:26+00:00",
  "source": "binance",
- "code_commit": "0c3fae550c9a",
- "data_fingerprint": "44ca5a3ddbeb2a4b",
- "universe_snapshot": "2026-12-17-run-50149734293.csv",
- "universe_size": 34,
+ "code_commit": "d422692bfad6",
+ "data_fingerprint": "ff9d0ca7f4afd765",
+ "universe_snapshot": "2026-12-18-run-50192149815.csv",
+ "universe_size": 33,
  "high_risk_stop_pct": 10.0,
  "btc_regime": {
-  "candle_open_utc": "2026-12-16T00:00:00Z",
-  "close": 44038.03,
-  "sma200": 69327.11125,
+  "candle_open_utc": "2026-12-17T00:00:00Z",
+  "close": 44843.37,
+  "sma200": 69182.95615,
   "above_sma200": false
  },
  "stale": [],
@@ -27,12 +27,12 @@
    "insufficient": [
     {
      "symbol": "GRAMUSDT",
-     "history_candles": 168,
+     "history_candles": 169,
      "needs": 220
     },
     {
      "symbol": "HYPEUSDT",
-     "history_candles": 84,
+     "history_candles": 85,
      "needs": 220
     }
    ],
@@ -58,16 +58,119 @@
    "timeframe": "1d",
    "min_candles": 200,
    "signals": [],
-   "watch": [],
+   "watch": [
+    {
+     "symbol": "TRUMPUSDT",
+     "base": "TRUMP",
+     "timeframe": "1d",
+     "strategy": "B-BBSQ",
+     "strategy_version": "1.0.0",
+     "params_hash": "9bbcd16acf0c",
+     "state": "WATCH",
+     "candle_open_utc": "2026-12-17T00:00:00Z",
+     "candle_close_utc": "2026-12-18T00:00:00Z",
+     "ref_price": 0.761,
+     "stop": null,
+     "target": null,
+     "rr": null,
+     "rr_note": "יחושב רק לאיתות מאושר",
+     "risk_pct_to_stop": null,
+     "high_risk": false,
+     "watch_invalidation": 0.75355,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.7535 מבטלת את ההתראה",
+     "breakout_level": 1.11,
+     "atr_pct": 11.78352297,
+     "realized_vol_30": 1.15724805,
+     "history_candles": 698,
+     "member": true,
+     "partial_in_window": false,
+     "median_qvol_30d": 7633366.0,
+     "spread_pct": 0.13114754098360668,
+     "depth_bid_1pct_usd": 114595.936974,
+     "depth_ask_1pct_usd": 131683.443409,
+     "liquidity_warnings": [],
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 14.44 (נדרש ≤ 15) · סגירה 0.761 מול SMA20 0.7535 · רמת פריצה 1.11, במרחק 45.86% מהסגירה · חסר לאישור: התכנסות ב-5 הנרות שלפני הפריצה, סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "rules": [
+      {
+       "rule": "squeeze_recent",
+       "label_he": "התכנסות ב-3 הנרות האחרונים",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 14.44 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "above_mid",
+       "label_he": "סגירה מעל הרצועה האמצעית",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "סגירה 0.761 מול SMA20 0.7535"
+      },
+      {
+       "rule": "below_level",
+       "label_he": "עדיין לא פרץ",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "רמת פריצה 1.11, במרחק 45.86% מהסגירה"
+      },
+      {
+       "rule": "squeeze_prior",
+       "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 41.11 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "close_above_upper",
+       "label_he": "סגירה מעל הרצועה העליונה",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 0.761 מול רצועה עליונה 0.815"
+      },
+      {
+       "rule": "close_above_range",
+       "label_he": "סגירה מעל שיא 20 הנרות",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 0.761 מול שיא הטווח 1.11"
+      },
+      {
+       "rule": "volume_surge",
+       "label_he": "נפח ≥ 1.5× הממוצע",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נפח פי 0.97 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+      },
+      {
+       "rule": "complete",
+       "label_he": "נר הפריצה שלם",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נר שלם"
+      }
+     ],
+     "episode_started_utc": "2026-12-17T00:00:00Z",
+     "signal_id": "0b231e57e42c6b7f",
+     "lifecycle": "new",
+     "first_seen_utc": "2026-12-18T00:27:26+00:00"
+    }
+   ],
    "insufficient": [
     {
      "symbol": "GRAMUSDT",
-     "history_candles": 168,
+     "history_candles": 169,
      "needs": 200
     },
     {
      "symbol": "HYPEUSDT",
-     "history_candles": 84,
+     "history_candles": 85,
      "needs": 200
     }
    ],
@@ -83,138 +186,36 @@
    "signals": [],
    "watch": [
     {
-     "symbol": "TRXUSDT",
-     "base": "TRX",
+     "symbol": "QNTUSDT",
+     "base": "QNT",
      "timeframe": "4h",
      "strategy": "B-BBSQ",
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-17T16:00:00Z",
-     "candle_close_utc": "2026-12-17T20:00:00Z",
-     "ref_price": 0.2809,
+     "candle_open_utc": "2026-12-17T20:00:00Z",
+     "candle_close_utc": "2026-12-18T00:00:00Z",
+     "ref_price": 115.65,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 0.2797,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.2797 מבטלת את ההתראה",
-     "breakout_level": 0.2831,
-     "atr_pct": 0.6277731,
-     "realized_vol_30": 0.19163693,
-     "history_candles": 18660,
+     "watch_invalidation": 113.972,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 113.972 מבטלת את ההתראה",
+     "breakout_level": 120.04,
+     "atr_pct": 3.0175472,
+     "realized_vol_30": 0.76277795,
+     "history_candles": 11807,
      "member": true,
      "partial_in_window": false,
-     "median_qvol_30d": 25209442.0,
-     "spread_pct": 0.0355808574986618,
-     "depth_bid_1pct_usd": 1562721.31836,
-     "depth_ask_1pct_usd": 1259353.25436,
+     "median_qvol_30d": 5126629.0,
+     "spread_pct": 0.04290924694271371,
+     "depth_bid_1pct_usd": 91031.12322,
+     "depth_ask_1pct_usd": 87883.48174,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 3.33 (נדרש ≤ 15) · סגירה 0.2809 מול SMA20 0.2797 · רמת פריצה 0.2831, במרחק 0.78% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
-     "rules": [
-      {
-       "rule": "squeeze_recent",
-       "label_he": "התכנסות ב-3 הנרות האחרונים",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 3.33 (נדרש ≤ 15)"
-      },
-      {
-       "rule": "above_mid",
-       "label_he": "סגירה מעל הרצועה האמצעית",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "סגירה 0.2809 מול SMA20 0.2797"
-      },
-      {
-       "rule": "below_level",
-       "label_he": "עדיין לא פרץ",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "רמת פריצה 0.2831, במרחק 0.78% מהסגירה"
-      },
-      {
-       "rule": "squeeze_prior",
-       "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 3.33 (נדרש ≤ 15)"
-      },
-      {
-       "rule": "close_above_upper",
-       "label_he": "סגירה מעל הרצועה העליונה",
-       "met": false,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "סגירה 0.2809 מול רצועה עליונה 0.2824"
-      },
-      {
-       "rule": "close_above_range",
-       "label_he": "סגירה מעל שיא 20 הנרות",
-       "met": false,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "סגירה 0.2809 מול שיא הטווח 0.2831"
-      },
-      {
-       "rule": "volume_surge",
-       "label_he": "נפח ≥ 1.5× הממוצע",
-       "met": false,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "נפח פי 0.49 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
-      },
-      {
-       "rule": "complete",
-       "label_he": "נר הפריצה שלם",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "נר שלם"
-      }
-     ],
-     "episode_started_utc": "2026-12-17T12:00:00Z",
-     "signal_id": "c0a3e2fef4115423",
-     "lifecycle": "active",
-     "first_seen_utc": "2026-12-17T16:27:38+00:00"
-    },
-    {
-     "symbol": "INJUSDT",
-     "base": "INJ",
-     "timeframe": "4h",
-     "strategy": "B-BBSQ",
-     "strategy_version": "1.0.0",
-     "params_hash": "9bbcd16acf0c",
-     "state": "WATCH",
-     "candle_open_utc": "2026-12-17T16:00:00Z",
-     "candle_close_utc": "2026-12-17T20:00:00Z",
-     "ref_price": 4.998,
-     "stop": null,
-     "target": null,
-     "rr": null,
-     "rr_note": "יחושב רק לאיתות מאושר",
-     "risk_pct_to_stop": null,
-     "high_risk": false,
-     "watch_invalidation": 4.787,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 4.787 מבטלת את ההתראה",
-     "breakout_level": 5.074,
-     "atr_pct": 2.52946508,
-     "realized_vol_30": 0.58031346,
-     "history_candles": 13492,
-     "member": true,
-     "partial_in_window": false,
-     "median_qvol_30d": 7198445.0,
-     "spread_pct": 0.02001801621459982,
-     "depth_bid_1pct_usd": 249820.36867,
-     "depth_ask_1pct_usd": 233562.55584,
-     "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 9.44 (נדרש ≤ 15) · סגירה 4.998 מול SMA20 4.787 · רמת פריצה 5.074, במרחק 1.52% מהסגירה · חסר לאישור: סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 9.44 (נדרש ≤ 15) · סגירה 115.65 מול SMA20 113.972 · רמת פריצה 120.04, במרחק 3.80% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -230,7 +231,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 4.998 מול SMA20 4.787"
+       "detail_he": "סגירה 115.65 מול SMA20 113.972"
       },
       {
        "rule": "below_level",
@@ -238,7 +239,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 5.074, במרחק 1.52% מהסגירה"
+       "detail_he": "רמת פריצה 120.04, במרחק 3.80% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
@@ -246,15 +247,15 @@
        "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 3.89 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 9.44 (נדרש ≤ 15)"
       },
       {
        "rule": "close_above_upper",
        "label_he": "סגירה מעל הרצועה העליונה",
-       "met": true,
+       "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 4.998 מול רצועה עליונה 4.99656"
+       "detail_he": "סגירה 115.65 מול רצועה עליונה 118.213"
       },
       {
        "rule": "close_above_range",
@@ -262,7 +263,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 4.998 מול שיא הטווח 5.074"
+       "detail_he": "סגירה 115.65 מול שיא הטווח 120.04"
       },
       {
        "rule": "volume_surge",
@@ -270,7 +271,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.59 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 0.83 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -281,10 +282,10 @@
        "detail_he": "נר שלם"
       }
      ],
-     "episode_started_utc": "2026-12-17T16:00:00Z",
-     "signal_id": "e94355656dabcd5f",
+     "episode_started_utc": "2026-12-17T20:00:00Z",
+     "signal_id": "acd1580ef8e12d70",
      "lifecycle": "new",
-     "first_seen_utc": "2026-12-17T20:27:09+00:00"
+     "first_seen_utc": "2026-12-18T00:27:26+00:00"
     }
    ],
    "insufficient": [],
@@ -301,23 +302,13 @@
    "watch": [],
    "insufficient": [
     {
-     "symbol": "ARBUSDT",
-     "history_candles": 1365,
-     "needs": 200
-    },
-    {
      "symbol": "GRAMUSDT",
-     "history_candles": 168,
+     "history_candles": 169,
      "needs": 200
     },
     {
      "symbol": "HYPEUSDT",
-     "history_candles": 84,
-     "needs": 200
-    },
-    {
-     "symbol": "STRKUSDT",
-     "history_candles": 1031,
+     "history_candles": 85,
      "needs": 200
     }
    ],
@@ -332,6 +323,27 @@
   "אין כאן ייעוץ השקעות. המערכת לא מבצעת מסחר ולא מחוברת לחשבון."
  ],
  "lifecycle": [
+  {
+   "signal_id": "28e51fd94c07b8f4",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "1d",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.7131",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": null,
+   "breakout_level": null,
+   "high_risk": null,
+   "detected_at_utc": "2026-10-27T07:18:54+00:00",
+   "episode_started_utc": "2026-10-26T00:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
   {
    "signal_id": "e7eefa4d67ffb122",
    "origin": "live_new",
@@ -348,6 +360,27 @@
    "high_risk": null,
    "detected_at_utc": "2026-10-27T07:18:54+00:00",
    "episode_started_utc": "2026-10-26T00:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "990c75f264a73880",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.7105",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.704945",
+   "breakout_level": "0.7181",
+   "high_risk": "False",
+   "detected_at_utc": "2026-10-27T08:07:07+00:00",
+   "episode_started_utc": "2026-10-27T04:00:00Z",
    "status": "unknown",
    "reason": "not_followable",
    "ended_candle_utc": null,
@@ -1068,6 +1101,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "b39aa1f1e2261076",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "SIGNAL",
+   "ref_price": "0.721",
+   "stop": "0.7026",
+   "target": "0.7476",
+   "watch_invalidation": "",
+   "breakout_level": "0.72005861",
+   "high_risk": "False",
+   "detected_at_utc": "2026-10-29T16:27:35+00:00",
+   "episode_started_utc": "2026-10-29T12:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "4d7090d982a36954",
    "origin": "live_new",
    "symbol": "DOTUSDT",
@@ -1167,6 +1221,27 @@
    "high_risk": "False",
    "detected_at_utc": "2026-10-29T16:27:35+00:00",
    "episode_started_utc": "2026-10-29T12:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "7bf3aa1a05aa238e",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.7145",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.70954",
+   "breakout_level": "0.7326",
+   "high_risk": "False",
+   "detected_at_utc": "2026-10-29T20:27:49+00:00",
+   "episode_started_utc": "2026-10-29T16:00:00Z",
    "status": "unknown",
    "reason": "not_followable",
    "ended_candle_utc": null,
@@ -1362,6 +1437,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "0160fd9ab0f00789",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.6969",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.695745",
+   "breakout_level": "0.7099",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-03T00:27:08+00:00",
+   "episode_started_utc": "2026-11-02T20:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "98a60e86802ed850",
    "origin": "live_new",
    "symbol": "FILUSDT",
@@ -1377,6 +1473,27 @@
    "high_risk": "False",
    "detected_at_utc": "2026-11-03T00:27:08+00:00",
    "episode_started_utc": "2026-11-02T20:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "3cb0b092c926de93",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.6988",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.697035",
+   "breakout_level": "0.7099",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-03T12:09:39+00:00",
+   "episode_started_utc": "2026-11-03T08:00:00Z",
    "status": "unknown",
    "reason": "not_followable",
    "ended_candle_utc": null,
@@ -1446,6 +1563,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "6698d8cc68deee9b",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.6989",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.69777",
+   "breakout_level": "0.7099",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-04T00:27:02+00:00",
+   "episode_started_utc": "2026-11-03T20:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "97e964bf61252472",
    "origin": "live_new",
    "symbol": "ICPUSDT",
@@ -1479,6 +1617,27 @@
    "target": "",
    "watch_invalidation": "0.62515",
    "breakout_level": "0.64299024",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-04T08:27:08+00:00",
+   "episode_started_utc": "2026-11-04T04:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "6211af248fdf961f",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.7024",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.697525",
+   "breakout_level": "0.7045",
    "high_risk": "False",
    "detected_at_utc": "2026-11-04T08:27:08+00:00",
    "episode_started_utc": "2026-11-04T04:00:00Z",
@@ -1551,6 +1710,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "f0dcb1661dd595eb",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "SIGNAL",
+   "ref_price": "0.7077",
+   "stop": "0.6944",
+   "target": "0.7276",
+   "watch_invalidation": "",
+   "breakout_level": "0.7064",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-04T16:27:44+00:00",
+   "episode_started_utc": "2026-11-04T12:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "7761678d532fa44a",
    "origin": "live_new",
    "symbol": "FILUSDT",
@@ -1614,6 +1794,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "462413ec8215bd35",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.702",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.69831",
+   "breakout_level": "0.7111",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-04T20:27:12+00:00",
+   "episode_started_utc": "2026-11-04T16:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "26b633f32f36715e",
    "origin": "live_new",
    "symbol": "SEIUSDT",
@@ -1629,6 +1830,27 @@
    "high_risk": "False",
    "detected_at_utc": "2026-11-04T20:27:12+00:00",
    "episode_started_utc": "2026-11-04T16:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "b403c12e9f9a1147",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "1d",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.7043",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.702795",
+   "breakout_level": "0.7326",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-05T00:27:35+00:00",
+   "episode_started_utc": "2026-11-04T00:00:00Z",
    "status": "unknown",
    "reason": "not_followable",
    "ended_candle_utc": null,
@@ -1971,6 +2193,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "60e365cf7165f2c2",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.3931",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.38835",
+   "breakout_level": "0.401",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-08T20:27:39+00:00",
+   "episode_started_utc": "2026-12-08T16:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "f465da4038f2b149",
    "origin": "live_new",
    "symbol": "ASTERUSDT",
@@ -1986,10 +2229,10 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-09T12:27:14+00:00",
    "episode_started_utc": "2026-12-09T08:00:00Z",
-   "candles_since_start": 50,
-   "status": "ended",
-   "reason": "invalidated",
-   "ended_candle_utc": "2026-12-11T04:00:00Z"
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
   },
   {
    "signal_id": "dd468d6386d37b5f",
@@ -2049,7 +2292,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-11T04:27:37+00:00",
    "episode_started_utc": "2026-12-11T00:00:00Z",
-   "candles_since_start": 40,
+   "candles_since_start": 41,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-11T04:00:00Z"
@@ -2070,7 +2313,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-11T12:27:38+00:00",
    "episode_started_utc": "2026-12-11T08:00:00Z",
-   "candles_since_start": 38,
+   "candles_since_start": 39,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-11T12:00:00Z"
@@ -2091,7 +2334,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-12T04:27:32+00:00",
    "episode_started_utc": "2026-12-12T00:00:00Z",
-   "candles_since_start": 34,
+   "candles_since_start": 35,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-12T08:00:00Z"
@@ -2112,7 +2355,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-12T08:27:27+00:00",
    "episode_started_utc": "2026-12-12T04:00:00Z",
-   "candles_since_start": 33,
+   "candles_since_start": 34,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-12T12:00:00Z"
@@ -2133,7 +2376,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-12T08:27:27+00:00",
    "episode_started_utc": "2026-12-12T04:00:00Z",
-   "candles_since_start": 33,
+   "candles_since_start": 34,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-13T00:00:00Z"
@@ -2154,10 +2397,10 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-12T16:27:02+00:00",
    "episode_started_utc": "2026-12-12T12:00:00Z",
-   "candles_since_start": 31,
-   "status": "ended",
-   "reason": "invalidated",
-   "ended_candle_utc": "2026-12-14T08:00:00Z"
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
   },
   {
    "signal_id": "490ba60ae72596fa",
@@ -2175,7 +2418,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T00:27:20+00:00",
    "episode_started_utc": "2026-12-12T20:00:00Z",
-   "candles_since_start": 29,
+   "candles_since_start": 30,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-13T08:00:00Z"
@@ -2196,7 +2439,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T04:26:54+00:00",
    "episode_started_utc": "2026-12-13T00:00:00Z",
-   "candles_since_start": 28,
+   "candles_since_start": 29,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2217,7 +2460,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T08:27:06+00:00",
    "episode_started_utc": "2026-12-13T04:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T16:00:00Z"
@@ -2238,7 +2481,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T08:27:06+00:00",
    "episode_started_utc": "2026-12-13T04:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2259,7 +2502,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T12:27:15+00:00",
    "episode_started_utc": "2026-12-13T08:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-13T12:00:00Z"
@@ -2280,7 +2523,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "left_universe",
    "ended_candle_utc": "2026-12-14T20:00:00Z"
@@ -2301,7 +2544,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2322,7 +2565,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-15T00:00:00Z"
@@ -2343,7 +2586,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2364,7 +2607,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T16:00:00Z"
@@ -2385,7 +2628,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-13T20:00:00Z"
@@ -2406,7 +2649,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-14T04:00:00Z"
@@ -2427,7 +2670,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2448,7 +2691,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T20:27:17+00:00",
    "episode_started_utc": "2026-12-13T16:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T12:00:00Z"
@@ -2469,7 +2712,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T20:27:17+00:00",
    "episode_started_utc": "2026-12-13T16:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T00:00:00Z"
@@ -2490,7 +2733,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T20:27:17+00:00",
    "episode_started_utc": "2026-12-13T16:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-13T20:00:00Z"
@@ -2511,7 +2754,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T20:27:17+00:00",
    "episode_started_utc": "2026-12-13T16:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-13T20:00:00Z"
@@ -2532,7 +2775,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T20:27:17+00:00",
    "episode_started_utc": "2026-12-13T16:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-13T20:00:00Z"
@@ -2553,7 +2796,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T04:26:57+00:00",
    "episode_started_utc": "2026-12-14T00:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2574,7 +2817,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T04:26:57+00:00",
    "episode_started_utc": "2026-12-14T00:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T04:00:00Z"
@@ -2595,7 +2838,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T04:26:57+00:00",
    "episode_started_utc": "2026-12-14T00:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2616,7 +2859,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T04:26:57+00:00",
    "episode_started_utc": "2026-12-14T00:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-14T04:00:00Z"
@@ -2637,7 +2880,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T04:26:57+00:00",
    "episode_started_utc": "2026-12-14T00:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T04:00:00Z"
@@ -2658,7 +2901,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2679,7 +2922,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2700,7 +2943,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2721,7 +2964,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2742,7 +2985,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-14T20:00:00Z"
@@ -2763,7 +3006,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -2784,7 +3027,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T16:27:22+00:00",
    "episode_started_utc": "2026-12-14T12:00:00Z",
-   "candles_since_start": 19,
+   "candles_since_start": 20,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T16:00:00Z"
@@ -2805,7 +3048,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-15T04:27:10+00:00",
    "episode_started_utc": "2026-12-15T00:00:00Z",
-   "candles_since_start": 16,
+   "candles_since_start": 17,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-15T04:00:00Z"
@@ -2826,7 +3069,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-15T12:27:15+00:00",
    "episode_started_utc": "2026-12-15T08:00:00Z",
-   "candles_since_start": 14,
+   "candles_since_start": 15,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-15T12:00:00Z"
@@ -2847,7 +3090,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-15T12:27:15+00:00",
    "episode_started_utc": "2026-12-15T08:00:00Z",
-   "candles_since_start": 14,
+   "candles_since_start": 15,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-15T16:00:00Z"
@@ -2868,7 +3111,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-15T20:27:21+00:00",
    "episode_started_utc": "2026-12-15T16:00:00Z",
-   "candles_since_start": 12,
+   "candles_since_start": 13,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-15T20:00:00Z"
@@ -2889,7 +3132,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-16T00:27:34+00:00",
    "episode_started_utc": "2026-12-15T20:00:00Z",
-   "candles_since_start": 11,
+   "candles_since_start": 12,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-16T12:00:00Z"
@@ -2910,7 +3153,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-16T20:27:40+00:00",
    "episode_started_utc": "2026-12-16T16:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-17T08:00:00Z"
@@ -2931,7 +3174,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-16T20:27:40+00:00",
    "episode_started_utc": "2026-12-16T16:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-17T04:00:00Z"
@@ -2952,7 +3195,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-16T20:27:40+00:00",
    "episode_started_utc": "2026-12-16T16:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-17T08:00:00Z"
@@ -2973,7 +3216,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-17T04:27:23+00:00",
    "episode_started_utc": "2026-12-17T00:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "active",
    "reason": null,
    "ended_candle_utc": null
@@ -2994,7 +3237,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-17T04:27:23+00:00",
    "episode_started_utc": "2026-12-17T00:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-17T08:00:00Z"
@@ -3015,7 +3258,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-17T04:27:23+00:00",
    "episode_started_utc": "2026-12-17T00:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-17T16:00:00Z"
@@ -3036,7 +3279,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-17T12:27:34+00:00",
    "episode_started_utc": "2026-12-17T08:00:00Z",
-   "candles_since_start": 2,
+   "candles_since_start": 3,
    "status": "active",
    "reason": null,
    "ended_candle_utc": null
@@ -3057,10 +3300,10 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-17T12:27:34+00:00",
    "episode_started_utc": "2026-12-17T08:00:00Z",
-   "candles_since_start": 2,
-   "status": "active",
-   "reason": null,
-   "ended_candle_utc": null
+   "candles_since_start": 3,
+   "status": "ended",
+   "reason": "closed_below_stop",
+   "ended_candle_utc": "2026-12-17T20:00:00Z"
   },
   {
    "signal_id": "c0a3e2fef4115423",
@@ -3078,10 +3321,10 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-17T16:27:38+00:00",
    "episode_started_utc": "2026-12-17T12:00:00Z",
-   "candles_since_start": 1,
-   "status": "active",
-   "reason": null,
-   "ended_candle_utc": null
+   "candles_since_start": 2,
+   "status": "ended",
+   "reason": "invalidated",
+   "ended_candle_utc": "2026-12-17T20:00:00Z"
   },
   {
    "signal_id": "e94355656dabcd5f",
@@ -3099,6 +3342,48 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-17T20:27:09+00:00",
    "episode_started_utc": "2026-12-17T16:00:00Z",
+   "candles_since_start": 1,
+   "status": "ended",
+   "reason": "invalidated",
+   "ended_candle_utc": "2026-12-17T20:00:00Z"
+  },
+  {
+   "signal_id": "0b231e57e42c6b7f",
+   "origin": "live_new",
+   "symbol": "TRUMPUSDT",
+   "timeframe": "1d",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.761",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.75355",
+   "breakout_level": "1.11",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-18T00:27:26+00:00",
+   "episode_started_utc": "2026-12-17T00:00:00Z",
+   "candles_since_start": 0,
+   "status": "new",
+   "reason": null,
+   "ended_candle_utc": null
+  },
+  {
+   "signal_id": "acd1580ef8e12d70",
+   "origin": "live_new",
+   "symbol": "QNTUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "115.65",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "113.972",
+   "breakout_level": "120.04",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-18T00:27:26+00:00",
+   "episode_started_utc": "2026-12-17T20:00:00Z",
    "candles_since_start": 0,
    "status": "new",
    "reason": null,
@@ -3106,27 +3391,6 @@
   }
  ],
  "lifecycle_ended": [
-  {
-   "signal_id": "f465da4038f2b149",
-   "origin": "live_new",
-   "symbol": "ASTERUSDT",
-   "timeframe": "4h",
-   "strategy": "B-BBSQ",
-   "strategy_version": "1.0.0",
-   "type": "WATCH",
-   "ref_price": "0.3916",
-   "stop": "",
-   "target": "",
-   "watch_invalidation": "0.390075",
-   "breakout_level": "0.401",
-   "high_risk": "False",
-   "detected_at_utc": "2026-12-09T12:27:14+00:00",
-   "episode_started_utc": "2026-12-09T08:00:00Z",
-   "candles_since_start": 50,
-   "status": "ended",
-   "reason": "invalidated",
-   "ended_candle_utc": "2026-12-11T04:00:00Z"
-  },
   {
    "signal_id": "6dfdc414c069ae96",
    "origin": "live_new",
@@ -3143,7 +3407,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-11T04:27:37+00:00",
    "episode_started_utc": "2026-12-11T00:00:00Z",
-   "candles_since_start": 40,
+   "candles_since_start": 41,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-11T04:00:00Z"
@@ -3164,7 +3428,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-11T12:27:38+00:00",
    "episode_started_utc": "2026-12-11T08:00:00Z",
-   "candles_since_start": 38,
+   "candles_since_start": 39,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-11T12:00:00Z"
@@ -3185,7 +3449,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-12T04:27:32+00:00",
    "episode_started_utc": "2026-12-12T00:00:00Z",
-   "candles_since_start": 34,
+   "candles_since_start": 35,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-12T08:00:00Z"
@@ -3206,7 +3470,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-12T08:27:27+00:00",
    "episode_started_utc": "2026-12-12T04:00:00Z",
-   "candles_since_start": 33,
+   "candles_since_start": 34,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-12T12:00:00Z"
@@ -3227,31 +3491,10 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-12T08:27:27+00:00",
    "episode_started_utc": "2026-12-12T04:00:00Z",
-   "candles_since_start": 33,
+   "candles_since_start": 34,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-13T00:00:00Z"
-  },
-  {
-   "signal_id": "43345da48bdcb437",
-   "origin": "live_new",
-   "symbol": "ASTERUSDT",
-   "timeframe": "4h",
-   "strategy": "B-BBSQ",
-   "strategy_version": "1.0.0",
-   "type": "WATCH",
-   "ref_price": "0.3953",
-   "stop": "",
-   "target": "",
-   "watch_invalidation": "0.394925",
-   "breakout_level": "0.4063",
-   "high_risk": "False",
-   "detected_at_utc": "2026-12-12T16:27:02+00:00",
-   "episode_started_utc": "2026-12-12T12:00:00Z",
-   "candles_since_start": 31,
-   "status": "ended",
-   "reason": "invalidated",
-   "ended_candle_utc": "2026-12-14T08:00:00Z"
   },
   {
    "signal_id": "490ba60ae72596fa",
@@ -3269,7 +3512,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T00:27:20+00:00",
    "episode_started_utc": "2026-12-12T20:00:00Z",
-   "candles_since_start": 29,
+   "candles_since_start": 30,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-13T08:00:00Z"
@@ -3290,7 +3533,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T04:26:54+00:00",
    "episode_started_utc": "2026-12-13T00:00:00Z",
-   "candles_since_start": 28,
+   "candles_since_start": 29,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3311,7 +3554,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T08:27:06+00:00",
    "episode_started_utc": "2026-12-13T04:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T16:00:00Z"
@@ -3332,7 +3575,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T08:27:06+00:00",
    "episode_started_utc": "2026-12-13T04:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3353,7 +3596,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T12:27:15+00:00",
    "episode_started_utc": "2026-12-13T08:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-13T12:00:00Z"
@@ -3374,7 +3617,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "left_universe",
    "ended_candle_utc": "2026-12-14T20:00:00Z"
@@ -3395,7 +3638,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3416,7 +3659,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-15T00:00:00Z"
@@ -3437,7 +3680,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3458,7 +3701,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T16:00:00Z"
@@ -3479,7 +3722,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-13T20:00:00Z"
@@ -3500,7 +3743,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-14T04:00:00Z"
@@ -3521,7 +3764,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T16:27:31+00:00",
    "episode_started_utc": "2026-12-13T12:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3542,7 +3785,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T20:27:17+00:00",
    "episode_started_utc": "2026-12-13T16:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T12:00:00Z"
@@ -3563,7 +3806,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T20:27:17+00:00",
    "episode_started_utc": "2026-12-13T16:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T00:00:00Z"
@@ -3584,7 +3827,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T20:27:17+00:00",
    "episode_started_utc": "2026-12-13T16:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-13T20:00:00Z"
@@ -3605,7 +3848,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T20:27:17+00:00",
    "episode_started_utc": "2026-12-13T16:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-13T20:00:00Z"
@@ -3626,7 +3869,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-13T20:27:17+00:00",
    "episode_started_utc": "2026-12-13T16:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-13T20:00:00Z"
@@ -3647,7 +3890,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T04:26:57+00:00",
    "episode_started_utc": "2026-12-14T00:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3668,7 +3911,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T04:26:57+00:00",
    "episode_started_utc": "2026-12-14T00:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T04:00:00Z"
@@ -3689,7 +3932,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T04:26:57+00:00",
    "episode_started_utc": "2026-12-14T00:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3710,7 +3953,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T04:26:57+00:00",
    "episode_started_utc": "2026-12-14T00:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-14T04:00:00Z"
@@ -3731,7 +3974,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T04:26:57+00:00",
    "episode_started_utc": "2026-12-14T00:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T04:00:00Z"
@@ -3752,7 +3995,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3773,7 +4016,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3794,7 +4037,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3815,7 +4058,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3836,7 +4079,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-14T20:00:00Z"
@@ -3857,7 +4100,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T08:27:11+00:00",
    "episode_started_utc": "2026-12-14T04:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T08:00:00Z"
@@ -3878,7 +4121,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-14T16:27:22+00:00",
    "episode_started_utc": "2026-12-14T12:00:00Z",
-   "candles_since_start": 19,
+   "candles_since_start": 20,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-14T16:00:00Z"
@@ -3899,7 +4142,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-15T04:27:10+00:00",
    "episode_started_utc": "2026-12-15T00:00:00Z",
-   "candles_since_start": 16,
+   "candles_since_start": 17,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-15T04:00:00Z"
@@ -3920,7 +4163,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-15T12:27:15+00:00",
    "episode_started_utc": "2026-12-15T08:00:00Z",
-   "candles_since_start": 14,
+   "candles_since_start": 15,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-15T12:00:00Z"
@@ -3941,7 +4184,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-15T12:27:15+00:00",
    "episode_started_utc": "2026-12-15T08:00:00Z",
-   "candles_since_start": 14,
+   "candles_since_start": 15,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-15T16:00:00Z"
@@ -3962,7 +4205,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-15T20:27:21+00:00",
    "episode_started_utc": "2026-12-15T16:00:00Z",
-   "candles_since_start": 12,
+   "candles_since_start": 13,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-15T20:00:00Z"
@@ -3983,7 +4226,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-16T00:27:34+00:00",
    "episode_started_utc": "2026-12-15T20:00:00Z",
-   "candles_since_start": 11,
+   "candles_since_start": 12,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-16T12:00:00Z"
@@ -4004,7 +4247,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-16T20:27:40+00:00",
    "episode_started_utc": "2026-12-16T16:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-17T08:00:00Z"
@@ -4025,7 +4268,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-16T20:27:40+00:00",
    "episode_started_utc": "2026-12-16T16:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-17T04:00:00Z"
@@ -4046,7 +4289,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-16T20:27:40+00:00",
    "episode_started_utc": "2026-12-16T16:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-17T08:00:00Z"
@@ -4067,7 +4310,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-17T04:27:23+00:00",
    "episode_started_utc": "2026-12-17T00:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-17T08:00:00Z"
@@ -4088,13 +4331,97 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-17T04:27:23+00:00",
    "episode_started_utc": "2026-12-17T00:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-17T16:00:00Z"
+  },
+  {
+   "signal_id": "e42c8c4fe4b2b2aa",
+   "origin": "live_new",
+   "symbol": "INJUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "SIGNAL",
+   "ref_price": "4.977",
+   "stop": "4.7699",
+   "target": "5.392",
+   "watch_invalidation": "",
+   "breakout_level": "4.973",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-17T12:27:34+00:00",
+   "episode_started_utc": "2026-12-17T08:00:00Z",
+   "candles_since_start": 3,
+   "status": "ended",
+   "reason": "closed_below_stop",
+   "ended_candle_utc": "2026-12-17T20:00:00Z"
+  },
+  {
+   "signal_id": "c0a3e2fef4115423",
+   "origin": "live_new",
+   "symbol": "TRXUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.2807",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.27957",
+   "breakout_level": "0.2831",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-17T16:27:38+00:00",
+   "episode_started_utc": "2026-12-17T12:00:00Z",
+   "candles_since_start": 2,
+   "status": "ended",
+   "reason": "invalidated",
+   "ended_candle_utc": "2026-12-17T20:00:00Z"
+  },
+  {
+   "signal_id": "e94355656dabcd5f",
+   "origin": "live_new",
+   "symbol": "INJUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "4.998",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "4.787",
+   "breakout_level": "5.074",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-17T20:27:09+00:00",
+   "episode_started_utc": "2026-12-17T16:00:00Z",
+   "candles_since_start": 1,
+   "status": "ended",
+   "reason": "invalidated",
+   "ended_candle_utc": "2026-12-17T20:00:00Z"
   }
  ],
  "lifecycle_unknown": [
+  {
+   "signal_id": "28e51fd94c07b8f4",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "1d",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.7131",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": null,
+   "breakout_level": null,
+   "high_risk": null,
+   "detected_at_utc": "2026-10-27T07:18:54+00:00",
+   "episode_started_utc": "2026-10-26T00:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
   {
    "signal_id": "e7eefa4d67ffb122",
    "origin": "live_new",
@@ -4111,6 +4438,27 @@
    "high_risk": null,
    "detected_at_utc": "2026-10-27T07:18:54+00:00",
    "episode_started_utc": "2026-10-26T00:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "990c75f264a73880",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.7105",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.704945",
+   "breakout_level": "0.7181",
+   "high_risk": "False",
+   "detected_at_utc": "2026-10-27T08:07:07+00:00",
+   "episode_started_utc": "2026-10-27T04:00:00Z",
    "status": "unknown",
    "reason": "not_followable",
    "ended_candle_utc": null,
@@ -4831,6 +5179,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "b39aa1f1e2261076",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "SIGNAL",
+   "ref_price": "0.721",
+   "stop": "0.7026",
+   "target": "0.7476",
+   "watch_invalidation": "",
+   "breakout_level": "0.72005861",
+   "high_risk": "False",
+   "detected_at_utc": "2026-10-29T16:27:35+00:00",
+   "episode_started_utc": "2026-10-29T12:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "4d7090d982a36954",
    "origin": "live_new",
    "symbol": "DOTUSDT",
@@ -4930,6 +5299,27 @@
    "high_risk": "False",
    "detected_at_utc": "2026-10-29T16:27:35+00:00",
    "episode_started_utc": "2026-10-29T12:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "7bf3aa1a05aa238e",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.7145",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.70954",
+   "breakout_level": "0.7326",
+   "high_risk": "False",
+   "detected_at_utc": "2026-10-29T20:27:49+00:00",
+   "episode_started_utc": "2026-10-29T16:00:00Z",
    "status": "unknown",
    "reason": "not_followable",
    "ended_candle_utc": null,
@@ -5125,6 +5515,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "0160fd9ab0f00789",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.6969",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.695745",
+   "breakout_level": "0.7099",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-03T00:27:08+00:00",
+   "episode_started_utc": "2026-11-02T20:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "98a60e86802ed850",
    "origin": "live_new",
    "symbol": "FILUSDT",
@@ -5140,6 +5551,27 @@
    "high_risk": "False",
    "detected_at_utc": "2026-11-03T00:27:08+00:00",
    "episode_started_utc": "2026-11-02T20:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "3cb0b092c926de93",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.6988",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.697035",
+   "breakout_level": "0.7099",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-03T12:09:39+00:00",
+   "episode_started_utc": "2026-11-03T08:00:00Z",
    "status": "unknown",
    "reason": "not_followable",
    "ended_candle_utc": null,
@@ -5209,6 +5641,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "6698d8cc68deee9b",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.6989",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.69777",
+   "breakout_level": "0.7099",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-04T00:27:02+00:00",
+   "episode_started_utc": "2026-11-03T20:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "97e964bf61252472",
    "origin": "live_new",
    "symbol": "ICPUSDT",
@@ -5242,6 +5695,27 @@
    "target": "",
    "watch_invalidation": "0.62515",
    "breakout_level": "0.64299024",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-04T08:27:08+00:00",
+   "episode_started_utc": "2026-11-04T04:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "6211af248fdf961f",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.7024",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.697525",
+   "breakout_level": "0.7045",
    "high_risk": "False",
    "detected_at_utc": "2026-11-04T08:27:08+00:00",
    "episode_started_utc": "2026-11-04T04:00:00Z",
@@ -5314,6 +5788,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "f0dcb1661dd595eb",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "SIGNAL",
+   "ref_price": "0.7077",
+   "stop": "0.6944",
+   "target": "0.7276",
+   "watch_invalidation": "",
+   "breakout_level": "0.7064",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-04T16:27:44+00:00",
+   "episode_started_utc": "2026-11-04T12:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "7761678d532fa44a",
    "origin": "live_new",
    "symbol": "FILUSDT",
@@ -5377,6 +5872,27 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "462413ec8215bd35",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.702",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.69831",
+   "breakout_level": "0.7111",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-04T20:27:12+00:00",
+   "episode_started_utc": "2026-11-04T16:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "26b633f32f36715e",
    "origin": "live_new",
    "symbol": "SEIUSDT",
@@ -5392,6 +5908,27 @@
    "high_risk": "False",
    "detected_at_utc": "2026-11-04T20:27:12+00:00",
    "episode_started_utc": "2026-11-04T16:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "b403c12e9f9a1147",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "1d",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.7043",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.702795",
+   "breakout_level": "0.7326",
+   "high_risk": "False",
+   "detected_at_utc": "2026-11-05T00:27:35+00:00",
+   "episode_started_utc": "2026-11-04T00:00:00Z",
    "status": "unknown",
    "reason": "not_followable",
    "ended_candle_utc": null,
@@ -5734,6 +6271,48 @@
    "candles_since_start": null
   },
   {
+   "signal_id": "60e365cf7165f2c2",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.3931",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.38835",
+   "breakout_level": "0.401",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-08T20:27:39+00:00",
+   "episode_started_utc": "2026-12-08T16:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
+   "signal_id": "f465da4038f2b149",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.3916",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.390075",
+   "breakout_level": "0.401",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-09T12:27:14+00:00",
+   "episode_started_utc": "2026-12-09T08:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
+  },
+  {
    "signal_id": "dd468d6386d37b5f",
    "origin": "live_new",
    "symbol": "ONDOUSDT",
@@ -5774,14 +6353,35 @@
    "reason": "not_followable",
    "ended_candle_utc": null,
    "candles_since_start": null
+  },
+  {
+   "signal_id": "43345da48bdcb437",
+   "origin": "live_new",
+   "symbol": "ASTERUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.3953",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.394925",
+   "breakout_level": "0.4063",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-12T16:27:02+00:00",
+   "episode_started_utc": "2026-12-12T12:00:00Z",
+   "status": "unknown",
+   "reason": "not_followable",
+   "ended_candle_utc": null,
+   "candles_since_start": null
   }
  ],
  "run_stats": {
   "journal_added": {
-   "live_new": 1
+   "live_new": 2
   },
-  "episodes_ended_new": 1,
-  "notifications_queued": 1,
+  "episodes_ended_new": 3,
+  "notifications_queued": 2,
   "notifications_sent": 0,
   "full_history_report": true
  }
