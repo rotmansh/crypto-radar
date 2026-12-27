@@ -1,10 +1,10 @@
 {
- "run": "2026-12-27-run-52108188082",
- "generated_utc": "2026-12-27T12:27:05+00:00",
+ "run": "2026-12-27-run-52137332508",
+ "generated_utc": "2026-12-27T16:27:29+00:00",
  "source": "binance",
- "code_commit": "31444c9b36e0",
- "data_fingerprint": "796aac8cabaa5de2",
- "universe_snapshot": "2026-12-27-run-52108188082.csv",
+ "code_commit": "8838b70ee4fa",
+ "data_fingerprint": "c63fcfd38af1df6a",
+ "universe_snapshot": "2026-12-27-run-52137332508.csv",
  "universe_size": 31,
  "high_risk_stop_pct": 10.0,
  "btc_regime": {
@@ -40,7 +40,8 @@
    "name_he": "A · תיקון לממוצע 50 (בהשראת הקורס)",
    "timeframe": "4h",
    "min_candles": 220,
-   "signals": [
+   "signals": [],
+   "watch": [
     {
      "symbol": "ENAUSDT",
      "base": "ENA",
@@ -48,30 +49,30 @@
      "strategy": "A-SMA50PB",
      "strategy_version": "1.0.0",
      "params_hash": "ff7efc6d7c94",
-     "state": "SIGNAL",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 0.1301,
-     "stop": 0.12597248,
-     "target": 0.1368,
-     "rr": 1.62324945,
-     "rr_note": null,
-     "risk_pct_to_stop": 3.17257494,
+     "state": "WATCH",
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 0.1295,
+     "stop": null,
+     "target": null,
+     "rr": null,
+     "rr_note": "יחושב רק לאיתות מאושר",
+     "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": null,
-     "watch_invalidation_he": null,
+     "watch_invalidation": 0.12355644,
+     "watch_invalidation_he": "סגירה מתחת ל-0.1236 (SMA50×0.98) מבטלת את ההתראה",
      "breakout_level": null,
-     "atr_pct": 2.79601593,
-     "realized_vol_30": 1.09402504,
-     "history_candles": 5995,
+     "atr_pct": 2.81792705,
+     "realized_vol_30": 1.08726503,
+     "history_candles": 5996,
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 24020116.0,
-     "spread_pct": 0.07695267410543803,
-     "depth_bid_1pct_usd": 507748.193447,
-     "depth_ask_1pct_usd": 349900.596413,
+     "spread_pct": 0.07677543186179576,
+     "depth_bid_1pct_usd": 354913.632644,
+     "depth_ask_1pct_usd": 292001.120485,
      "liquidity_warnings": [],
-     "reason_he": "סגירה 0.1301 > SMA200 0.1067 · SMA50 0.126 > SMA200 0.1067 · SMA200 עכשיו 0.1067 מול 0.1037 לפני 20 נרות · SMA50 עכשיו 0.126 מול 0.1237 לפני 10 נרות · 2 כיבודים קודמים של SMA50 ב-150 נרות (נדרשים 2) · שיא סגירה ב-20 נרות 0.1343 מול SMA50+ATR 0.1296 · השפל הנמוך ב-5 נרות: 0.83% מ-SMA50 (נדרש ≤ +1%) · הסגירה הנמוכה ב-5 נרות: 2.02% מ-SMA50 (נדרש ≥ −2%) · פתיחה 0.1286 → סגירה 0.1301 · סגירה 0.1301 מול SMA50 0.126 · סגירה 0.1301 מול שיא קודם 0.1288 · נר שלם",
+     "reason_he": "סגירה 0.1295 > SMA200 0.1069 · SMA50 0.1261 > SMA200 0.1069 · SMA200 עכשיו 0.1069 מול 0.1039 לפני 20 נרות · SMA50 עכשיו 0.1261 מול 0.1239 לפני 10 נרות · 2 כיבודים קודמים של SMA50 ב-150 נרות (נדרשים 2) · שיא סגירה ב-20 נרות 0.1343 מול SMA50+ATR 0.1297 · השפל הנמוך ב-5 נרות: 0.81% מ-SMA50 (נדרש ≤ +1%) · הסגירה הנמוכה ב-5 נרות: 2.02% מ-SMA50 (נדרש ≥ −2%) · חסר לאישור: נר ירוק, סגירה מעל שיא הנר הקודם",
      "rules": [
       {
        "rule": "close_above_sma200",
@@ -79,7 +80,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": true,
-       "detail_he": "סגירה 0.1301 > SMA200 0.1067"
+       "detail_he": "סגירה 0.1295 > SMA200 0.1069"
       },
       {
        "rule": "sma50_above_sma200",
@@ -87,7 +88,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": true,
-       "detail_he": "SMA50 0.126 > SMA200 0.1067"
+       "detail_he": "SMA50 0.1261 > SMA200 0.1069"
       },
       {
        "rule": "sma200_rising",
@@ -95,7 +96,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": true,
-       "detail_he": "SMA200 עכשיו 0.1067 מול 0.1037 לפני 20 נרות"
+       "detail_he": "SMA200 עכשיו 0.1069 מול 0.1039 לפני 20 נרות"
       },
       {
        "rule": "sma50_rising",
@@ -103,7 +104,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": true,
-       "detail_he": "SMA50 עכשיו 0.126 מול 0.1237 לפני 10 נרות"
+       "detail_he": "SMA50 עכשיו 0.1261 מול 0.1239 לפני 10 נרות"
       },
       {
        "rule": "prior_respects",
@@ -119,7 +120,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": true,
-       "detail_he": "שיא סגירה ב-20 נרות 0.1343 מול SMA50+ATR 0.1296"
+       "detail_he": "שיא סגירה ב-20 נרות 0.1343 מול SMA50+ATR 0.1297"
       },
       {
        "rule": "touch_recent",
@@ -127,7 +128,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": true,
-       "detail_he": "השפל הנמוך ב-5 נרות: 0.83% מ-SMA50 (נדרש ≤ +1%)"
+       "detail_he": "השפל הנמוך ב-5 נרות: 0.81% מ-SMA50 (נדרש ≤ +1%)"
       },
       {
        "rule": "no_close_break",
@@ -140,10 +141,10 @@
       {
        "rule": "green",
        "label_he": "נר ירוק",
-       "met": true,
+       "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "פתיחה 0.1286 → סגירה 0.1301"
+       "detail_he": "פתיחה 0.1301 → סגירה 0.1295"
       },
       {
        "rule": "close_above_sma50",
@@ -151,15 +152,15 @@
        "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.1301 מול SMA50 0.126"
+       "detail_he": "סגירה 0.1295 מול SMA50 0.1261"
       },
       {
        "rule": "close_above_prev_high",
        "label_he": "סגירה מעל שיא הנר הקודם",
-       "met": true,
+       "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.1301 מול שיא קודם 0.1288"
+       "detail_he": "סגירה 0.1295 מול שיא קודם 0.1318"
       },
       {
        "rule": "complete",
@@ -170,13 +171,12 @@
        "detail_he": "נר שלם"
       }
      ],
-     "episode_started_utc": "2026-12-27T08:00:00Z",
-     "signal_id": "39da60517e0a7f23",
+     "episode_started_utc": "2026-12-27T12:00:00Z",
+     "signal_id": "8690e3ee0b877825",
      "lifecycle": "new",
-     "first_seen_utc": "2026-12-27T12:27:05+00:00"
+     "first_seen_utc": "2026-12-27T16:27:29+00:00"
     }
    ],
-   "watch": [],
    "insufficient": [],
    "not_member_now": []
   },
@@ -215,9 +215,9 @@
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 13023701.0,
-     "spread_pct": 0.07883326763895683,
-     "depth_bid_1pct_usd": 386656.22358,
-     "depth_ask_1pct_usd": 234367.5468,
+     "spread_pct": 0.07945967421534901,
+     "depth_bid_1pct_usd": 337404.12342,
+     "depth_ask_1pct_usd": 322529.90005,
      "liquidity_warnings": [],
      "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 5.56 (נדרש ≤ 15) · סגירה 0.1271 מול SMA20 0.127 · רמת פריצה 0.155, במרחק 21.95% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
@@ -317,9 +317,9 @@
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 7033972.0,
-     "spread_pct": 0.01045751633985977,
-     "depth_bid_1pct_usd": 107114.45555,
-     "depth_ask_1pct_usd": 88221.48664,
+     "spread_pct": 0.01049042748492538,
+     "depth_bid_1pct_usd": 100078.28565,
+     "depth_ask_1pct_usd": 89914.74527,
      "liquidity_warnings": [],
      "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 11.11 (נדרש ≤ 15) · סגירה 95.03 מול SMA20 91.2115 · רמת פריצה 100.02, במרחק 5.25% מהסגירה · חסר לאישור: התכנסות ב-5 הנרות שלפני הפריצה, סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
@@ -419,9 +419,9 @@
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 5790243.0,
-     "spread_pct": 0.05351886540005047,
-     "depth_bid_1pct_usd": 254285.6272,
-     "depth_ask_1pct_usd": 421996.4152,
+     "spread_pct": 0.053233963268562313,
+     "depth_bid_1pct_usd": 277608.3836,
+     "depth_ask_1pct_usd": 317580.8354,
      "liquidity_warnings": [],
      "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 7.78 (נדרש ≤ 15) · סגירה 185.6 מול SMA20 183.455 · רמת פריצה 193.6, במרחק 4.31% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
@@ -521,9 +521,9 @@
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 5259514.0,
-     "spread_pct": 0.09555661729575046,
-     "depth_bid_1pct_usd": 168754.63,
-     "depth_ask_1pct_usd": 133854.78599,
+     "spread_pct": 0.09675858732462783,
+     "depth_bid_1pct_usd": 165158.02182,
+     "depth_ask_1pct_usd": 103816.80411,
      "liquidity_warnings": [],
      "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 10.00 (נדרש ≤ 15) · סגירה 0.1055 מול SMA20 0.1037 · רמת פריצה 0.1182, במרחק 12.04% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
@@ -623,9 +623,9 @@
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 5041938.0,
-     "spread_pct": 0.019273393080858323,
-     "depth_bid_1pct_usd": 229586.23679999998,
-     "depth_ask_1pct_usd": 213328.12239,
+     "spread_pct": 0.019453360568044628,
+     "depth_bid_1pct_usd": 105577.9231,
+     "depth_ask_1pct_usd": 103793.22761,
      "liquidity_warnings": [],
      "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 9.44 (נדרש ≤ 15) · סגירה 5.184 מול SMA20 4.98215 · רמת פריצה 5.596, במרחק 7.95% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
@@ -716,110 +716,7 @@
    "name_he": "B · התכנסות בולינגר ופריצה",
    "timeframe": "4h",
    "min_candles": 200,
-   "signals": [
-    {
-     "symbol": "UNIUSDT",
-     "base": "UNI",
-     "timeframe": "4h",
-     "strategy": "B-BBSQ",
-     "strategy_version": "1.0.0",
-     "params_hash": "9bbcd16acf0c",
-     "state": "SIGNAL",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 4.658,
-     "stop": 4.4839,
-     "target": 4.934,
-     "rr": 1.58529581,
-     "rr_note": null,
-     "risk_pct_to_stop": 3.73765565,
-     "high_risk": false,
-     "watch_invalidation": null,
-     "watch_invalidation_he": null,
-     "breakout_level": 4.619,
-     "atr_pct": 2.23585342,
-     "realized_vol_30": 0.66370932,
-     "history_candles": 13755,
-     "member": true,
-     "partial_in_window": false,
-     "median_qvol_30d": 17682365.0,
-     "spread_pct": 0.021415569118756486,
-     "depth_bid_1pct_usd": 523475.23245,
-     "depth_ask_1pct_usd": 251718.10246999998,
-     "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 0.56 (נדרש ≤ 15) · סגירה 4.658 מול רצועה עליונה 4.61823 · סגירה 4.658 מול שיא הטווח 4.619 · נפח פי 2.29 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5) · נר שלם",
-     "rules": [
-      {
-       "rule": "squeeze_recent",
-       "label_he": "התכנסות ב-3 הנרות האחרונים",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 0.56 (נדרש ≤ 15)"
-      },
-      {
-       "rule": "above_mid",
-       "label_he": "סגירה מעל הרצועה האמצעית",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "סגירה 4.658 מול SMA20 4.4839"
-      },
-      {
-       "rule": "below_level",
-       "label_he": "עדיין לא פרץ",
-       "met": false,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "רמת פריצה 4.619, במרחק -0.84% מהסגירה"
-      },
-      {
-       "rule": "squeeze_prior",
-       "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 0.56 (נדרש ≤ 15)"
-      },
-      {
-       "rule": "close_above_upper",
-       "label_he": "סגירה מעל הרצועה העליונה",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "סגירה 4.658 מול רצועה עליונה 4.61823"
-      },
-      {
-       "rule": "close_above_range",
-       "label_he": "סגירה מעל שיא 20 הנרות",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "סגירה 4.658 מול שיא הטווח 4.619"
-      },
-      {
-       "rule": "volume_surge",
-       "label_he": "נפח ≥ 1.5× הממוצע",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "נפח פי 2.29 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
-      },
-      {
-       "rule": "complete",
-       "label_he": "נר הפריצה שלם",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "נר שלם"
-      }
-     ],
-     "episode_started_utc": "2026-12-27T08:00:00Z",
-     "signal_id": "01b484bded4dd075",
-     "lifecycle": "new",
-     "first_seen_utc": "2026-12-27T12:27:05+00:00"
-    }
-   ],
+   "signals": [],
    "watch": [
     {
      "symbol": "BTCUSDT",
@@ -829,29 +726,29 @@
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 50017.82,
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 49939.69,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 49308.1785,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 49,308.2 מבטלת את ההתראה",
+     "watch_invalidation": 49414.1335,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 49,414.1 מבטלת את ההתראה",
      "breakout_level": 50704.68,
-     "atr_pct": 1.59351498,
-     "realized_vol_30": 0.67748751,
-     "history_candles": 20500,
+     "atr_pct": 1.60886188,
+     "realized_vol_30": 0.67821694,
+     "history_candles": 20501,
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 1287564506.0,
-     "spread_pct": 2.0097462649191795e-05,
-     "depth_bid_1pct_usd": 6490338.5852978,
-     "depth_ask_1pct_usd": 9672370.9136719,
+     "spread_pct": 2.0037769195230623e-05,
+     "depth_bid_1pct_usd": 5732706.0165324,
+     "depth_ask_1pct_usd": 7454045.8504781,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 5.00 (נדרש ≤ 15) · סגירה 50,017.8 מול SMA20 49,308.2 · רמת פריצה 50,704.7, במרחק 1.37% מהסגירה · חסר לאישור: התכנסות ב-5 הנרות שלפני הפריצה, סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 2.22 (נדרש ≤ 15) · סגירה 49,939.7 מול SMA20 49,414.1 · רמת פריצה 50,704.7, במרחק 1.53% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -859,7 +756,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 5.00 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 2.22 (נדרש ≤ 15)"
       },
       {
        "rule": "above_mid",
@@ -867,7 +764,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 50,017.8 מול SMA20 49,308.2"
+       "detail_he": "סגירה 49,939.7 מול SMA20 49,414.1"
       },
       {
        "rule": "below_level",
@@ -875,15 +772,15 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 50,704.7, במרחק 1.37% מהסגירה"
+       "detail_he": "רמת פריצה 50,704.7, במרחק 1.53% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
        "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
-       "met": false,
+       "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 21.67 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 5.00 (נדרש ≤ 15)"
       },
       {
        "rule": "close_above_upper",
@@ -891,7 +788,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 50,017.8 מול רצועה עליונה 50,456"
+       "detail_he": "סגירה 49,939.7 מול רצועה עליונה 50,368"
       },
       {
        "rule": "close_above_range",
@@ -899,7 +796,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 50,017.8 מול שיא הטווח 50,704.7"
+       "detail_he": "סגירה 49,939.7 מול שיא הטווח 50,704.7"
       },
       {
        "rule": "volume_surge",
@@ -907,7 +804,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.65 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 0.94 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -920,7 +817,7 @@
      ],
      "episode_started_utc": "2026-12-27T08:00:00Z",
      "signal_id": "c54b0c3a9f1c95c2",
-     "lifecycle": "new",
+     "lifecycle": "active",
      "first_seen_utc": "2026-12-27T12:27:05+00:00"
     },
     {
@@ -931,29 +828,29 @@
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 1598.48,
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 1599.32,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 1574.7425,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 1,574.74 מבטלת את ההתראה",
+     "watch_invalidation": 1577.0055,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 1,577.01 מבטלת את ההתראה",
      "breakout_level": 1625.73,
-     "atr_pct": 1.67550768,
-     "realized_vol_30": 0.63067678,
-     "history_candles": 20500,
+     "atr_pct": 1.71637462,
+     "realized_vol_30": 0.63046306,
+     "history_candles": 20501,
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 517235633.0,
-     "spread_pct": 0.0006283439680544212,
-     "depth_bid_1pct_usd": 6062123.266807,
-     "depth_ask_1pct_usd": 6031526.575167,
+     "spread_pct": 0.0006264388517370151,
+     "depth_bid_1pct_usd": 6467314.976972,
+     "depth_ask_1pct_usd": 6862093.33473,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 6.11 (נדרש ≤ 15) · סגירה 1,598.48 מול SMA20 1,574.74 · רמת פריצה 1,625.73, במרחק 1.70% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 6.11 (נדרש ≤ 15) · סגירה 1,599.32 מול SMA20 1,577.01 · רמת פריצה 1,625.73, במרחק 1.65% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -969,7 +866,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 1,598.48 מול SMA20 1,574.74"
+       "detail_he": "סגירה 1,599.32 מול SMA20 1,577.01"
       },
       {
        "rule": "below_level",
@@ -977,7 +874,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 1,625.73, במרחק 1.70% מהסגירה"
+       "detail_he": "רמת פריצה 1,625.73, במרחק 1.65% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
@@ -985,7 +882,7 @@
        "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 8.33 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 6.11 (נדרש ≤ 15)"
       },
       {
        "rule": "close_above_upper",
@@ -993,7 +890,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 1,598.48 מול רצועה עליונה 1,606.65"
+       "detail_he": "סגירה 1,599.32 מול רצועה עליונה 1,609.14"
       },
       {
        "rule": "close_above_range",
@@ -1001,7 +898,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 1,598.48 מול שיא הטווח 1,625.73"
+       "detail_he": "סגירה 1,599.32 מול שיא הטווח 1,625.73"
       },
       {
        "rule": "volume_surge",
@@ -1009,7 +906,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.65 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 0.92 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -1026,36 +923,36 @@
      "first_seen_utc": "2026-12-27T00:27:25+00:00"
     },
     {
-     "symbol": "XRPUSDT",
-     "base": "XRP",
+     "symbol": "SOLUSDT",
+     "base": "SOL",
      "timeframe": "4h",
      "strategy": "B-BBSQ",
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 0.8088,
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 60.77,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 0.8081,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.8081 מבטלת את ההתראה",
-     "breakout_level": 0.8329,
-     "atr_pct": 1.56723595,
-     "realized_vol_30": 0.71900576,
-     "history_candles": 18946,
+     "watch_invalidation": 60.688,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 60.688 מבטלת את ההתראה",
+     "breakout_level": 62.69,
+     "atr_pct": 1.66921281,
+     "realized_vol_30": 0.69620338,
+     "history_candles": 13977,
      "member": true,
      "partial_in_window": false,
-     "median_qvol_30d": 79930044.0,
-     "spread_pct": 0.012420045954168662,
-     "depth_bid_1pct_usd": 1511263.7822,
-     "depth_ask_1pct_usd": 1259447.89344,
+     "median_qvol_30d": 180664688.0,
+     "spread_pct": 0.016489405556926393,
+     "depth_bid_1pct_usd": 1895542.06831,
+     "depth_ask_1pct_usd": 2624569.1549299997,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 14.44 (נדרש ≤ 15) · סגירה 0.8088 מול SMA20 0.8081 · רמת פריצה 0.8329, במרחק 2.98% מהסגירה · חסר לאישור: התכנסות ב-5 הנרות שלפני הפריצה, סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 8.89 (נדרש ≤ 15) · סגירה 60.77 מול SMA20 60.688 · רמת פריצה 62.69, במרחק 3.16% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -1063,7 +960,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 14.44 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 8.89 (נדרש ≤ 15)"
       },
       {
        "rule": "above_mid",
@@ -1071,7 +968,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 0.8088 מול SMA20 0.8081"
+       "detail_he": "סגירה 60.77 מול SMA20 60.688"
       },
       {
        "rule": "below_level",
@@ -1079,15 +976,15 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 0.8329, במרחק 2.98% מהסגירה"
+       "detail_he": "רמת פריצה 62.69, במרחק 3.16% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
        "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
-       "met": false,
+       "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 22.78 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 13.33 (נדרש ≤ 15)"
       },
       {
        "rule": "close_above_upper",
@@ -1095,7 +992,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.8088 מול רצועה עליונה 0.8272"
+       "detail_he": "סגירה 60.77 מול רצועה עליונה 62.1527"
       },
       {
        "rule": "close_above_range",
@@ -1103,7 +1000,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.8088 מול שיא הטווח 0.8329"
+       "detail_he": "סגירה 60.77 מול שיא הטווח 62.69"
       },
       {
        "rule": "volume_surge",
@@ -1111,7 +1008,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.35 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 0.72 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -1122,10 +1019,112 @@
        "detail_he": "נר שלם"
       }
      ],
-     "episode_started_utc": "2026-12-27T08:00:00Z",
-     "signal_id": "1316ff036df424dd",
+     "episode_started_utc": "2026-12-27T12:00:00Z",
+     "signal_id": "29a52bb8a139da21",
      "lifecycle": "new",
-     "first_seen_utc": "2026-12-27T12:27:05+00:00"
+     "first_seen_utc": "2026-12-27T16:27:29+00:00"
+    },
+    {
+     "symbol": "ZECUSDT",
+     "base": "ZEC",
+     "timeframe": "4h",
+     "strategy": "B-BBSQ",
+     "strategy_version": "1.0.0",
+     "params_hash": "9bbcd16acf0c",
+     "state": "WATCH",
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 811.2,
+     "stop": null,
+     "target": null,
+     "rr": null,
+     "rr_note": "יחושב רק לאיתות מאושר",
+     "risk_pct_to_stop": null,
+     "high_risk": false,
+     "watch_invalidation": 800.86,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 800.86 מבטלת את ההתראה",
+     "breakout_level": 840.51871405,
+     "atr_pct": 3.01492581,
+     "realized_vol_30": 2.00702144,
+     "history_candles": 17027,
+     "member": true,
+     "partial_in_window": false,
+     "median_qvol_30d": 121114351.0,
+     "spread_pct": 0.012354067576752455,
+     "depth_bid_1pct_usd": 3402331.6746,
+     "depth_ask_1pct_usd": 3665481.3686,
+     "liquidity_warnings": [],
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 13.33 (נדרש ≤ 15) · סגירה 811.2 מול SMA20 800.86 · רמת פריצה 840.519, במרחק 3.61% מהסגירה · חסר לאישור: התכנסות ב-5 הנרות שלפני הפריצה, סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "rules": [
+      {
+       "rule": "squeeze_recent",
+       "label_he": "התכנסות ב-3 הנרות האחרונים",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 13.33 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "above_mid",
+       "label_he": "סגירה מעל הרצועה האמצעית",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "סגירה 811.2 מול SMA20 800.86"
+      },
+      {
+       "rule": "below_level",
+       "label_he": "עדיין לא פרץ",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "רמת פריצה 840.519, במרחק 3.61% מהסגירה"
+      },
+      {
+       "rule": "squeeze_prior",
+       "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 32.22 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "close_above_upper",
+       "label_he": "סגירה מעל הרצועה העליונה",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 811.2 מול רצועה עליונה 840.519"
+      },
+      {
+       "rule": "close_above_range",
+       "label_he": "סגירה מעל שיא 20 הנרות",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 811.2 מול שיא הטווח 836.7"
+      },
+      {
+       "rule": "volume_surge",
+       "label_he": "נפח ≥ 1.5× הממוצע",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נפח פי 0.77 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+      },
+      {
+       "rule": "complete",
+       "label_he": "נר הפריצה שלם",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נר שלם"
+      }
+     ],
+     "episode_started_utc": "2026-12-27T12:00:00Z",
+     "signal_id": "941505c4b77ece8d",
+     "lifecycle": "new",
+     "first_seen_utc": "2026-12-27T16:27:29+00:00"
     },
     {
      "symbol": "BNBUSDT",
@@ -1135,29 +1134,29 @@
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 471.0,
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 469.9,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 465.83,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 465.83 מבטלת את ההתראה",
+     "watch_invalidation": 466.335,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 466.335 מבטלת את ההתראה",
      "breakout_level": 476.0,
-     "atr_pct": 1.26829336,
-     "realized_vol_30": 0.51539175,
-     "history_candles": 20015,
+     "atr_pct": 1.29750406,
+     "realized_vol_30": 0.51661633,
+     "history_candles": 20016,
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 56045694.0,
-     "spread_pct": 0.021310602024512036,
-     "depth_bid_1pct_usd": 2056834.8086,
-     "depth_ask_1pct_usd": 2933398.3072,
+     "spread_pct": 0.021301523058903555,
+     "depth_bid_1pct_usd": 2312506.7892,
+     "depth_ask_1pct_usd": 2481975.6519,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 2.22 (נדרש ≤ 15) · סגירה 471 מול SMA20 465.83 · רמת פריצה 476, במרחק 1.06% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 2.22 (נדרש ≤ 15) · סגירה 469.9 מול SMA20 466.335 · רמת פריצה 476, במרחק 1.30% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -1173,7 +1172,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 471 מול SMA20 465.83"
+       "detail_he": "סגירה 469.9 מול SMA20 466.335"
       },
       {
        "rule": "below_level",
@@ -1181,7 +1180,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 476, במרחק 1.06% מהסגירה"
+       "detail_he": "רמת פריצה 476, במרחק 1.30% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
@@ -1189,7 +1188,7 @@
        "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 10.00 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 2.22 (נדרש ≤ 15)"
       },
       {
        "rule": "close_above_upper",
@@ -1197,7 +1196,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 471 מול רצועה עליונה 472.58"
+       "detail_he": "סגירה 469.9 מול רצועה עליונה 472.706"
       },
       {
        "rule": "close_above_range",
@@ -1205,7 +1204,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 471 מול שיא הטווח 476"
+       "detail_he": "סגירה 469.9 מול שיא הטווח 476"
       },
       {
        "rule": "volume_surge",
@@ -1213,7 +1212,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.91 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 0.85 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -1230,138 +1229,36 @@
      "first_seen_utc": "2026-12-27T04:27:16+00:00"
     },
     {
-     "symbol": "ENAUSDT",
-     "base": "ENA",
+     "symbol": "HYPEUSDT",
+     "base": "HYPE",
      "timeframe": "4h",
      "strategy": "B-BBSQ",
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 0.1301,
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 69.63,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 0.129775,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.1298 מבטלת את ההתראה",
-     "breakout_level": 0.1368,
-     "atr_pct": 2.79601593,
-     "realized_vol_30": 1.09402504,
-     "history_candles": 5995,
+     "watch_invalidation": 69.486,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 69.486 מבטלת את ההתראה",
+     "breakout_level": 71.0,
+     "atr_pct": 1.72283282,
+     "realized_vol_30": 0.67203699,
+     "history_candles": 566,
      "member": true,
      "partial_in_window": false,
-     "median_qvol_30d": 24020116.0,
-     "spread_pct": 0.07695267410543803,
-     "depth_bid_1pct_usd": 507748.193447,
-     "depth_ask_1pct_usd": 349900.596413,
+     "median_qvol_30d": 39383012.0,
+     "spread_pct": 0.01439573886130442,
+     "depth_bid_1pct_usd": 1430403.1132,
+     "depth_ask_1pct_usd": 1641344.95961,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 1.11 (נדרש ≤ 15) · סגירה 0.1301 מול SMA20 0.1298 · רמת פריצה 0.1368, במרחק 5.15% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
-     "rules": [
-      {
-       "rule": "squeeze_recent",
-       "label_he": "התכנסות ב-3 הנרות האחרונים",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 1.11 (נדרש ≤ 15)"
-      },
-      {
-       "rule": "above_mid",
-       "label_he": "סגירה מעל הרצועה האמצעית",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "סגירה 0.1301 מול SMA20 0.1298"
-      },
-      {
-       "rule": "below_level",
-       "label_he": "עדיין לא פרץ",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "רמת פריצה 0.1368, במרחק 5.15% מהסגירה"
-      },
-      {
-       "rule": "squeeze_prior",
-       "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 1.67 (נדרש ≤ 15)"
-      },
-      {
-       "rule": "close_above_upper",
-       "label_he": "סגירה מעל הרצועה העליונה",
-       "met": false,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "סגירה 0.1301 מול רצועה עליונה 0.1342"
-      },
-      {
-       "rule": "close_above_range",
-       "label_he": "סגירה מעל שיא 20 הנרות",
-       "met": false,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "סגירה 0.1301 מול שיא הטווח 0.1368"
-      },
-      {
-       "rule": "volume_surge",
-       "label_he": "נפח ≥ 1.5× הממוצע",
-       "met": false,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "נפח פי 1.12 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
-      },
-      {
-       "rule": "complete",
-       "label_he": "נר הפריצה שלם",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "נר שלם"
-      }
-     ],
-     "episode_started_utc": "2026-12-27T08:00:00Z",
-     "signal_id": "590c33411c9bb282",
-     "lifecycle": "new",
-     "first_seen_utc": "2026-12-27T12:27:05+00:00"
-    },
-    {
-     "symbol": "TRXUSDT",
-     "base": "TRX",
-     "timeframe": "4h",
-     "strategy": "B-BBSQ",
-     "strategy_version": "1.0.0",
-     "params_hash": "9bbcd16acf0c",
-     "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 0.2873,
-     "stop": null,
-     "target": null,
-     "rr": null,
-     "rr_note": "יחושב רק לאיתות מאושר",
-     "risk_pct_to_stop": null,
-     "high_risk": false,
-     "watch_invalidation": 0.28624,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.2862 מבטלת את ההתראה",
-     "breakout_level": 0.2873,
-     "atr_pct": 0.35295722,
-     "realized_vol_30": 0.13151828,
-     "history_candles": 18718,
-     "member": true,
-     "partial_in_window": false,
-     "median_qvol_30d": 23327321.0,
-     "spread_pct": 0.03477656059817232,
-     "depth_bid_1pct_usd": 899329.5174799999,
-     "depth_ask_1pct_usd": 763465.75359,
-     "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 0.56 (נדרש ≤ 15) · סגירה 0.2873 מול SMA20 0.2862 · רמת פריצה 0.2873, במרחק 0.00% מהסגירה · חסר לאישור: סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 0.56 (נדרש ≤ 15) · סגירה 69.63 מול SMA20 69.486 · רמת פריצה 71, במרחק 1.97% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -1377,7 +1274,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 0.2873 מול SMA20 0.2862"
+       "detail_he": "סגירה 69.63 מול SMA20 69.486"
       },
       {
        "rule": "below_level",
@@ -1385,7 +1282,109 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 0.2873, במרחק 0.00% מהסגירה"
+       "detail_he": "רמת פריצה 71, במרחק 1.97% מהסגירה"
+      },
+      {
+       "rule": "squeeze_prior",
+       "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 0.56 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "close_above_upper",
+       "label_he": "סגירה מעל הרצועה העליונה",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 69.63 מול רצועה עליונה 70.5802"
+      },
+      {
+       "rule": "close_above_range",
+       "label_he": "סגירה מעל שיא 20 הנרות",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 69.63 מול שיא הטווח 71"
+      },
+      {
+       "rule": "volume_surge",
+       "label_he": "נפח ≥ 1.5× הממוצע",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נפח פי 0.55 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+      },
+      {
+       "rule": "complete",
+       "label_he": "נר הפריצה שלם",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נר שלם"
+      }
+     ],
+     "episode_started_utc": "2026-12-27T12:00:00Z",
+     "signal_id": "0a86846b63080dee",
+     "lifecycle": "new",
+     "first_seen_utc": "2026-12-27T16:27:29+00:00"
+    },
+    {
+     "symbol": "TRXUSDT",
+     "base": "TRX",
+     "timeframe": "4h",
+     "strategy": "B-BBSQ",
+     "strategy_version": "1.0.0",
+     "params_hash": "9bbcd16acf0c",
+     "state": "WATCH",
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 0.2872,
+     "stop": null,
+     "target": null,
+     "rr": null,
+     "rr_note": "יחושב רק לאיתות מאושר",
+     "risk_pct_to_stop": null,
+     "high_risk": false,
+     "watch_invalidation": 0.286315,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.2863 מבטלת את ההתראה",
+     "breakout_level": 0.2876,
+     "atr_pct": 0.34526958,
+     "realized_vol_30": 0.12997413,
+     "history_candles": 18719,
+     "member": true,
+     "partial_in_window": false,
+     "median_qvol_30d": 23327321.0,
+     "spread_pct": 0.03483713638740445,
+     "depth_bid_1pct_usd": 857516.3884,
+     "depth_ask_1pct_usd": 767362.99742,
+     "liquidity_warnings": [],
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 0.56 (נדרש ≤ 15) · סגירה 0.2872 מול SMA20 0.2863 · רמת פריצה 0.2876, במרחק 0.14% מהסגירה · חסר לאישור: סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "rules": [
+      {
+       "rule": "squeeze_recent",
+       "label_he": "התכנסות ב-3 הנרות האחרונים",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 0.56 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "above_mid",
+       "label_he": "סגירה מעל הרצועה האמצעית",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "סגירה 0.2872 מול SMA20 0.2863"
+      },
+      {
+       "rule": "below_level",
+       "label_he": "עדיין לא פרץ",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "רמת פריצה 0.2876, במרחק 0.14% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
@@ -1401,7 +1400,7 @@
        "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.2873 מול רצועה עליונה 0.287"
+       "detail_he": "סגירה 0.2872 מול רצועה עליונה 0.2872"
       },
       {
        "rule": "close_above_range",
@@ -1409,7 +1408,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.2873 מול שיא הטווח 0.2873"
+       "detail_he": "סגירה 0.2872 מול שיא הטווח 0.2876"
       },
       {
        "rule": "volume_surge",
@@ -1417,7 +1416,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.91 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 1.02 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -1434,138 +1433,36 @@
      "first_seen_utc": "2026-12-26T04:27:33+00:00"
     },
     {
-     "symbol": "LTCUSDT",
-     "base": "LTC",
+     "symbol": "UNIUSDT",
+     "base": "UNI",
      "timeframe": "4h",
      "strategy": "B-BBSQ",
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 42.59,
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 4.647,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 42.1435,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 42.1435 מבטלת את ההתראה",
-     "breakout_level": 42.91,
-     "atr_pct": 1.64612367,
-     "realized_vol_30": 0.46027378,
-     "history_candles": 19793,
+     "watch_invalidation": 4.4921,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 4.4921 מבטלת את ההתראה",
+     "breakout_level": 4.739,
+     "atr_pct": 2.3715741,
+     "realized_vol_30": 0.66548104,
+     "history_candles": 13756,
      "member": true,
      "partial_in_window": false,
-     "median_qvol_30d": 14942855.0,
-     "spread_pct": 0.023438415563119926,
-     "depth_bid_1pct_usd": 274677.94617,
-     "depth_ask_1pct_usd": 310141.52244000003,
+     "median_qvol_30d": 17682365.0,
+     "spread_pct": 0.021774632553082943,
+     "depth_bid_1pct_usd": 531966.36451,
+     "depth_ask_1pct_usd": 318515.77053,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 0.56 (נדרש ≤ 15) · סגירה 42.59 מול SMA20 42.1435 · רמת פריצה 42.91, במרחק 0.75% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
-     "rules": [
-      {
-       "rule": "squeeze_recent",
-       "label_he": "התכנסות ב-3 הנרות האחרונים",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 0.56 (נדרש ≤ 15)"
-      },
-      {
-       "rule": "above_mid",
-       "label_he": "סגירה מעל הרצועה האמצעית",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "סגירה 42.59 מול SMA20 42.1435"
-      },
-      {
-       "rule": "below_level",
-       "label_he": "עדיין לא פרץ",
-       "met": true,
-       "in_watch": true,
-       "in_signal": false,
-       "detail_he": "רמת פריצה 42.91, במרחק 0.75% מהסגירה"
-      },
-      {
-       "rule": "squeeze_prior",
-       "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 0.56 (נדרש ≤ 15)"
-      },
-      {
-       "rule": "close_above_upper",
-       "label_he": "סגירה מעל הרצועה העליונה",
-       "met": false,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "סגירה 42.59 מול רצועה עליונה 42.7175"
-      },
-      {
-       "rule": "close_above_range",
-       "label_he": "סגירה מעל שיא 20 הנרות",
-       "met": false,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "סגירה 42.59 מול שיא הטווח 42.91"
-      },
-      {
-       "rule": "volume_surge",
-       "label_he": "נפח ≥ 1.5× הממוצע",
-       "met": false,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "נפח פי 1.18 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
-      },
-      {
-       "rule": "complete",
-       "label_he": "נר הפריצה שלם",
-       "met": true,
-       "in_watch": false,
-       "in_signal": true,
-       "detail_he": "נר שלם"
-      }
-     ],
-     "episode_started_utc": "2026-12-27T08:00:00Z",
-     "signal_id": "39b394370bd9d532",
-     "lifecycle": "new",
-     "first_seen_utc": "2026-12-27T12:27:05+00:00"
-    },
-    {
-     "symbol": "LINKUSDT",
-     "base": "LINK",
-     "timeframe": "4h",
-     "strategy": "B-BBSQ",
-     "strategy_version": "1.0.0",
-     "params_hash": "9bbcd16acf0c",
-     "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 7.897,
-     "stop": null,
-     "target": null,
-     "rr": null,
-     "rr_note": "יחושב רק לאיתות מאושר",
-     "risk_pct_to_stop": null,
-     "high_risk": false,
-     "watch_invalidation": 7.87265,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 7.87265 מבטלת את ההתראה",
-     "breakout_level": 8.107,
-     "atr_pct": 1.65095011,
-     "realized_vol_30": 0.63725208,
-     "history_candles": 17408,
-     "member": true,
-     "partial_in_window": false,
-     "median_qvol_30d": 12408616.0,
-     "spread_pct": 0.012720218787767398,
-     "depth_bid_1pct_usd": 340058.93295,
-     "depth_ask_1pct_usd": 259586.08685999998,
-     "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 1.67 (נדרש ≤ 15) · סגירה 7.897 מול SMA20 7.87265 · רמת פריצה 8.107, במרחק 2.66% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 1.67 (נדרש ≤ 15) · סגירה 4.647 מול SMA20 4.4921 · רמת פריצה 4.739, במרחק 1.98% מהסגירה · חסר לאישור: סגירה מעל שיא 20 הנרות",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -1581,7 +1478,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 7.897 מול SMA20 7.87265"
+       "detail_he": "סגירה 4.647 מול SMA20 4.4921"
       },
       {
        "rule": "below_level",
@@ -1589,7 +1486,211 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 8.107, במרחק 2.66% מהסגירה"
+       "detail_he": "רמת פריצה 4.739, במרחק 1.98% מהסגירה"
+      },
+      {
+       "rule": "squeeze_prior",
+       "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 0.56 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "close_above_upper",
+       "label_he": "סגירה מעל הרצועה העליונה",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 4.647 מול רצועה עליונה 4.64407"
+      },
+      {
+       "rule": "close_above_range",
+       "label_he": "סגירה מעל שיא 20 הנרות",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 4.647 מול שיא הטווח 4.739"
+      },
+      {
+       "rule": "volume_surge",
+       "label_he": "נפח ≥ 1.5× הממוצע",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נפח פי 1.56 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+      },
+      {
+       "rule": "complete",
+       "label_he": "נר הפריצה שלם",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נר שלם"
+      }
+     ],
+     "episode_started_utc": "2026-12-27T12:00:00Z",
+     "signal_id": "4eebe12e481bfae0",
+     "lifecycle": "new",
+     "first_seen_utc": "2026-12-27T16:27:29+00:00"
+    },
+    {
+     "symbol": "LTCUSDT",
+     "base": "LTC",
+     "timeframe": "4h",
+     "strategy": "B-BBSQ",
+     "strategy_version": "1.0.0",
+     "params_hash": "9bbcd16acf0c",
+     "state": "WATCH",
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 42.73,
+     "stop": null,
+     "target": null,
+     "rr": null,
+     "rr_note": "יחושב רק לאיתות מאושר",
+     "risk_pct_to_stop": null,
+     "high_risk": false,
+     "watch_invalidation": 42.1625,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 42.1625 מבטלת את ההתראה",
+     "breakout_level": 42.91,
+     "atr_pct": 1.63219099,
+     "realized_vol_30": 0.46063697,
+     "history_candles": 19794,
+     "member": true,
+     "partial_in_window": false,
+     "median_qvol_30d": 14942855.0,
+     "spread_pct": 0.0234494079024458,
+     "depth_bid_1pct_usd": 294804.70028,
+     "depth_ask_1pct_usd": 262414.22034,
+     "liquidity_warnings": [],
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 1.11 (נדרש ≤ 15) · סגירה 42.73 מול SMA20 42.1625 · רמת פריצה 42.91, במרחק 0.42% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "rules": [
+      {
+       "rule": "squeeze_recent",
+       "label_he": "התכנסות ב-3 הנרות האחרונים",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 1.11 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "above_mid",
+       "label_he": "סגירה מעל הרצועה האמצעית",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "סגירה 42.73 מול SMA20 42.1625"
+      },
+      {
+       "rule": "below_level",
+       "label_he": "עדיין לא פרץ",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "רמת פריצה 42.91, במרחק 0.42% מהסגירה"
+      },
+      {
+       "rule": "squeeze_prior",
+       "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 0.56 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "close_above_upper",
+       "label_he": "סגירה מעל הרצועה העליונה",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 42.73 מול רצועה עליונה 42.7856"
+      },
+      {
+       "rule": "close_above_range",
+       "label_he": "סגירה מעל שיא 20 הנרות",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 42.73 מול שיא הטווח 42.91"
+      },
+      {
+       "rule": "volume_surge",
+       "label_he": "נפח ≥ 1.5× הממוצע",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נפח פי 1.39 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+      },
+      {
+       "rule": "complete",
+       "label_he": "נר הפריצה שלם",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נר שלם"
+      }
+     ],
+     "episode_started_utc": "2026-12-27T08:00:00Z",
+     "signal_id": "39b394370bd9d532",
+     "lifecycle": "active",
+     "first_seen_utc": "2026-12-27T12:27:05+00:00"
+    },
+    {
+     "symbol": "LINKUSDT",
+     "base": "LINK",
+     "timeframe": "4h",
+     "strategy": "B-BBSQ",
+     "strategy_version": "1.0.0",
+     "params_hash": "9bbcd16acf0c",
+     "state": "WATCH",
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 7.886,
+     "stop": null,
+     "target": null,
+     "rr": null,
+     "rr_note": "יחושב רק לאיתות מאושר",
+     "risk_pct_to_stop": null,
+     "high_risk": false,
+     "watch_invalidation": 7.87595,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 7.87595 מבטלת את ההתראה",
+     "breakout_level": 8.107,
+     "atr_pct": 1.69095494,
+     "realized_vol_30": 0.63753988,
+     "history_candles": 17409,
+     "member": true,
+     "partial_in_window": false,
+     "median_qvol_30d": 12408616.0,
+     "spread_pct": 0.012713749920532017,
+     "depth_bid_1pct_usd": 318734.725,
+     "depth_ask_1pct_usd": 210367.96941,
+     "liquidity_warnings": [],
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 1.67 (נדרש ≤ 15) · סגירה 7.886 מול SMA20 7.87595 · רמת פריצה 8.107, במרחק 2.80% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "rules": [
+      {
+       "rule": "squeeze_recent",
+       "label_he": "התכנסות ב-3 הנרות האחרונים",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 1.67 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "above_mid",
+       "label_he": "סגירה מעל הרצועה האמצעית",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "סגירה 7.886 מול SMA20 7.87595"
+      },
+      {
+       "rule": "below_level",
+       "label_he": "עדיין לא פרץ",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "רמת פריצה 8.107, במרחק 2.80% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
@@ -1605,7 +1706,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 7.897 מול רצועה עליונה 8.01542"
+       "detail_he": "סגירה 7.886 מול רצועה עליונה 8.01674"
       },
       {
        "rule": "close_above_range",
@@ -1613,7 +1714,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 7.897 מול שיא הטווח 8.107"
+       "detail_he": "סגירה 7.886 מול שיא הטווח 8.107"
       },
       {
        "rule": "volume_surge",
@@ -1621,7 +1722,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.90 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 1.10 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -1634,7 +1735,7 @@
      ],
      "episode_started_utc": "2026-12-27T08:00:00Z",
      "signal_id": "3e20e9c70a73ef74",
-     "lifecycle": "new",
+     "lifecycle": "active",
      "first_seen_utc": "2026-12-27T12:27:05+00:00"
     },
     {
@@ -1645,29 +1746,29 @@
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 0.003136,
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 0.003222,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 0.0030921,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.003092 מבטלת את ההתראה",
+     "watch_invalidation": 0.00310785,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.003108 מבטלת את ההתראה",
      "breakout_level": 0.003275,
-     "atr_pct": 2.79215406,
-     "realized_vol_30": 1.3314034,
-     "history_candles": 2832,
+     "atr_pct": 2.8427449,
+     "realized_vol_30": 1.31866537,
+     "history_candles": 2833,
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 8626695.0,
-     "spread_pct": 0.03202562049638748,
-     "depth_bid_1pct_usd": 213273.987569,
-     "depth_ask_1pct_usd": 183662.683836,
+     "spread_pct": 0.03042750646584916,
+     "depth_bid_1pct_usd": 156121.689101,
+     "depth_ask_1pct_usd": 140801.727406,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 10.00 (נדרש ≤ 15) · סגירה 0.003136 מול SMA20 0.003092 · רמת פריצה 0.003275, במרחק 4.43% מהסגירה · חסר לאישור: התכנסות ב-5 הנרות שלפני הפריצה, סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 3.33 (נדרש ≤ 15) · סגירה 0.003222 מול SMA20 0.003108 · רמת פריצה 0.003275, במרחק 1.64% מהסגירה · חסר לאישור: סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -1675,7 +1776,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 10.00 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 3.33 (נדרש ≤ 15)"
       },
       {
        "rule": "above_mid",
@@ -1683,7 +1784,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 0.003136 מול SMA20 0.003092"
+       "detail_he": "סגירה 0.003222 מול SMA20 0.003108"
       },
       {
        "rule": "below_level",
@@ -1691,23 +1792,23 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 0.003275, במרחק 4.43% מהסגירה"
+       "detail_he": "רמת פריצה 0.003275, במרחק 1.64% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
        "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
-       "met": false,
+       "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 35.00 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 10.00 (נדרש ≤ 15)"
       },
       {
        "rule": "close_above_upper",
        "label_he": "סגירה מעל הרצועה העליונה",
-       "met": false,
+       "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.003136 מול רצועה עליונה 0.003222"
+       "detail_he": "סגירה 0.003222 מול רצועה עליונה 0.00322"
       },
       {
        "rule": "close_above_range",
@@ -1715,7 +1816,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.003136 מול שיא הטווח 0.003275"
+       "detail_he": "סגירה 0.003222 מול שיא הטווח 0.003275"
       },
       {
        "rule": "volume_surge",
@@ -1723,7 +1824,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.33 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 1.15 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -1736,7 +1837,7 @@
      ],
      "episode_started_utc": "2026-12-27T08:00:00Z",
      "signal_id": "8ea9f9007ce8f549",
-     "lifecycle": "new",
+     "lifecycle": "active",
      "first_seen_utc": "2026-12-27T12:27:05+00:00"
     },
     {
@@ -1747,29 +1848,29 @@
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 95.55,
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 95.52,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 94.8185,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 94.8185 מבטלת את ההתראה",
+     "watch_invalidation": 94.9395,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 94.9395 מבטלת את ההתראה",
      "breakout_level": 99.66,
-     "atr_pct": 2.02508226,
-     "realized_vol_30": 0.82676295,
-     "history_candles": 13587,
+     "atr_pct": 2.06049289,
+     "realized_vol_30": 0.81950452,
+     "history_candles": 13588,
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 7033972.0,
-     "spread_pct": 0.01045751633985977,
-     "depth_bid_1pct_usd": 107114.45555,
-     "depth_ask_1pct_usd": 88221.48664,
+     "spread_pct": 0.01049042748492538,
+     "depth_bid_1pct_usd": 100078.28565,
+     "depth_ask_1pct_usd": 89914.74527,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 3.89 (נדרש ≤ 15) · סגירה 95.55 מול SMA20 94.8185 · רמת פריצה 99.66, במרחק 4.30% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 2.22 (נדרש ≤ 15) · סגירה 95.52 מול SMA20 94.9395 · רמת פריצה 99.66, במרחק 4.33% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -1777,7 +1878,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 3.89 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 2.22 (נדרש ≤ 15)"
       },
       {
        "rule": "above_mid",
@@ -1785,7 +1886,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 95.55 מול SMA20 94.8185"
+       "detail_he": "סגירה 95.52 מול SMA20 94.9395"
       },
       {
        "rule": "below_level",
@@ -1793,7 +1894,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 99.66, במרחק 4.30% מהסגירה"
+       "detail_he": "רמת פריצה 99.66, במרחק 4.33% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
@@ -1801,7 +1902,7 @@
        "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 9.44 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 3.89 (נדרש ≤ 15)"
       },
       {
        "rule": "close_above_upper",
@@ -1809,7 +1910,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 95.55 מול רצועה עליונה 97.4161"
+       "detail_he": "סגירה 95.52 מול רצועה עליונה 97.4288"
       },
       {
        "rule": "close_above_range",
@@ -1817,7 +1918,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 95.55 מול שיא הטווח 99.66"
+       "detail_he": "סגירה 95.52 מול שיא הטווח 99.66"
       },
       {
        "rule": "volume_surge",
@@ -1825,7 +1926,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.40 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 0.82 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -1849,29 +1950,29 @@
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 187.4,
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 187.9,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 185.545,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 185.545 מבטלת את ההתראה",
+     "watch_invalidation": 185.79,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 185.79 מבטלת את ההתראה",
      "breakout_level": 191.8,
-     "atr_pct": 1.59844441,
-     "realized_vol_30": 0.61200507,
-     "history_candles": 15516,
+     "atr_pct": 1.63997957,
+     "realized_vol_30": 0.61101615,
+     "history_candles": 15517,
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 5790243.0,
-     "spread_pct": 0.05351886540005047,
-     "depth_bid_1pct_usd": 254285.6272,
-     "depth_ask_1pct_usd": 421996.4152,
+     "spread_pct": 0.053233963268562313,
+     "depth_bid_1pct_usd": 277608.3836,
+     "depth_ask_1pct_usd": 317580.8354,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 2.22 (נדרש ≤ 15) · סגירה 187.4 מול SMA20 185.545 · רמת פריצה 191.8, במרחק 2.35% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 2.22 (נדרש ≤ 15) · סגירה 187.9 מול SMA20 185.79 · רמת פריצה 191.8, במרחק 2.08% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -1887,7 +1988,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 187.4 מול SMA20 185.545"
+       "detail_he": "סגירה 187.9 מול SMA20 185.79"
       },
       {
        "rule": "below_level",
@@ -1895,7 +1996,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 191.8, במרחק 2.35% מהסגירה"
+       "detail_he": "רמת פריצה 191.8, במרחק 2.08% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
@@ -1911,7 +2012,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 187.4 מול רצועה עליונה 188.91"
+       "detail_he": "סגירה 187.9 מול רצועה עליונה 189.091"
       },
       {
        "rule": "close_above_range",
@@ -1919,7 +2020,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 187.4 מול שיא הטווח 191.8"
+       "detail_he": "סגירה 187.9 מול שיא הטווח 191.8"
       },
       {
        "rule": "volume_surge",
@@ -1927,7 +2028,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.25 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 0.58 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -1944,36 +2045,36 @@
      "first_seen_utc": "2026-12-26T12:27:21+00:00"
     },
     {
-     "symbol": "ALGOUSDT",
-     "base": "ALGO",
+     "symbol": "HBARUSDT",
+     "base": "HBAR",
      "timeframe": "4h",
      "strategy": "B-BBSQ",
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-27T08:00:00Z",
-     "candle_close_utc": "2026-12-27T12:00:00Z",
-     "ref_price": 0.1108,
+     "candle_open_utc": "2026-12-27T12:00:00Z",
+     "candle_close_utc": "2026-12-27T16:00:00Z",
+     "ref_price": 0.04747,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 0.108725,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.1087 מבטלת את ההתראה",
-     "breakout_level": 0.1147,
-     "atr_pct": 2.68410583,
-     "realized_vol_30": 0.7915498,
-     "history_candles": 16471,
+     "watch_invalidation": 0.047189,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.04719 מבטלת את ההתראה",
+     "breakout_level": 0.04862,
+     "atr_pct": 1.86016517,
+     "realized_vol_30": 0.72752474,
+     "history_candles": 15878,
      "member": true,
      "partial_in_window": false,
-     "median_qvol_30d": 5327517.0,
-     "spread_pct": 0.0926354793886085,
-     "depth_bid_1pct_usd": 159490.12099999998,
-     "depth_ask_1pct_usd": 174366.7653,
+     "median_qvol_30d": 5278168.0,
+     "spread_pct": 0.02110817941951688,
+     "depth_bid_1pct_usd": 279666.62937,
+     "depth_ask_1pct_usd": 255591.46181,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 2.78 (נדרש ≤ 15) · סגירה 0.1108 מול SMA20 0.1087 · רמת פריצה 0.1147, במרחק 3.52% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 7.22 (נדרש ≤ 15) · סגירה 0.04747 מול SMA20 0.04719 · רמת פריצה 0.04862, במרחק 2.42% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -1981,7 +2082,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 2.78 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 7.22 (נדרש ≤ 15)"
       },
       {
        "rule": "above_mid",
@@ -1989,7 +2090,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 0.1108 מול SMA20 0.1087"
+       "detail_he": "סגירה 0.04747 מול SMA20 0.04719"
       },
       {
        "rule": "below_level",
@@ -1997,7 +2098,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 0.1147, במרחק 3.52% מהסגירה"
+       "detail_he": "רמת פריצה 0.04862, במרחק 2.42% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
@@ -2005,7 +2106,7 @@
        "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 2.22 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 10.56 (נדרש ≤ 15)"
       },
       {
        "rule": "close_above_upper",
@@ -2013,7 +2114,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.1108 מול רצועה עליונה 0.1127"
+       "detail_he": "סגירה 0.04747 מול רצועה עליונה 0.04844"
       },
       {
        "rule": "close_above_range",
@@ -2021,7 +2122,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.1108 מול שיא הטווח 0.1147"
+       "detail_he": "סגירה 0.04747 מול שיא הטווח 0.04862"
       },
       {
        "rule": "volume_surge",
@@ -2029,7 +2130,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 1.22 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 1.06 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -2040,10 +2141,10 @@
        "detail_he": "נר שלם"
       }
      ],
-     "episode_started_utc": "2026-12-27T08:00:00Z",
-     "signal_id": "de1a41562134ed8d",
+     "episode_started_utc": "2026-12-27T12:00:00Z",
+     "signal_id": "da966e4da3df511e",
      "lifecycle": "new",
-     "first_seen_utc": "2026-12-27T12:27:05+00:00"
+     "first_seen_utc": "2026-12-27T16:27:29+00:00"
     }
    ],
    "insufficient": [],
@@ -2084,9 +2185,9 @@
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 22576460.0,
-     "spread_pct": 0.016250914113912607,
-     "depth_bid_1pct_usd": 149907.3391893,
-     "depth_ask_1pct_usd": 152346.13542140002,
+     "spread_pct": 0.03269042170643868,
+     "depth_bid_1pct_usd": 165822.8076812,
+     "depth_ask_1pct_usd": 139225.0860115,
      "liquidity_warnings": [],
      "reason_he": "סגירה 0.06115 · SMA50 0.04012 · SMA200 0.03773 · SMA50 עכשיו 0.04012 מול 0.03797 לפני 10 נרות · קו RS (מחיר/BTC) 64.17% ביחס לממוצע 50 שלו · תשואה יחסית ל-BTC ב-30 יום: 142.55% · אחוזון 100.00 מתוך 30 מטבעות (נדרש ≥ 80) · סגירה 0.06115 מול שיא סגירה 20 יום 0.06634 · חסר לאישור: סגירה בשיא 20 יום",
      "rules": [
@@ -4786,7 +4887,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T00:27:36+00:00",
    "episode_started_utc": "2026-12-19T20:00:00Z",
-   "candles_since_start": 45,
+   "candles_since_start": 46,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-21T16:00:00Z"
@@ -4828,7 +4929,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T08:27:05+00:00",
    "episode_started_utc": "2026-12-20T04:00:00Z",
-   "candles_since_start": 43,
+   "candles_since_start": 44,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-21T00:00:00Z"
@@ -4849,7 +4950,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T16:27:13+00:00",
    "episode_started_utc": "2026-12-20T12:00:00Z",
-   "candles_since_start": 41,
+   "candles_since_start": 42,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-20T20:00:00Z"
@@ -4870,7 +4971,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T20:13:41+00:00",
    "episode_started_utc": "2026-12-20T16:00:00Z",
-   "candles_since_start": 40,
+   "candles_since_start": 41,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-20T20:00:00Z"
@@ -4912,7 +5013,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T20:13:41+00:00",
    "episode_started_utc": "2026-12-20T16:00:00Z",
-   "candles_since_start": 40,
+   "candles_since_start": 41,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-20T20:00:00Z"
@@ -4933,7 +5034,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T20:13:41+00:00",
    "episode_started_utc": "2026-12-20T16:00:00Z",
-   "candles_since_start": 40,
+   "candles_since_start": 41,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-20T20:00:00Z"
@@ -4996,7 +5097,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-23T00:27:39+00:00",
    "episode_started_utc": "2026-12-22T20:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-24T12:00:00Z"
@@ -5038,7 +5139,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-23T04:27:24+00:00",
    "episode_started_utc": "2026-12-23T00:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T12:00:00Z"
@@ -5059,7 +5160,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-23T12:27:31+00:00",
    "episode_started_utc": "2026-12-23T08:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-23T16:00:00Z"
@@ -5080,7 +5181,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-23T23:34:41+00:00",
    "episode_started_utc": "2026-12-23T16:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-25T08:00:00Z"
@@ -5101,7 +5202,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T20:00:00Z"
@@ -5185,7 +5286,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-25T04:00:00Z"
@@ -5206,7 +5307,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-24T16:00:00Z"
@@ -5227,7 +5328,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-24T08:00:00Z"
@@ -5248,7 +5349,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T20:00:00Z"
@@ -5269,7 +5370,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T16:00:00Z"
@@ -5290,7 +5391,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T04:27:10+00:00",
    "episode_started_utc": "2026-12-24T00:00:00Z",
-   "candles_since_start": 20,
+   "candles_since_start": 21,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-24T16:00:00Z"
@@ -5311,7 +5412,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T08:27:23+00:00",
    "episode_started_utc": "2026-12-24T04:00:00Z",
-   "candles_since_start": 19,
+   "candles_since_start": 20,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T20:00:00Z"
@@ -5332,7 +5433,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T08:27:23+00:00",
    "episode_started_utc": "2026-12-24T04:00:00Z",
-   "candles_since_start": 19,
+   "candles_since_start": 20,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-24T12:00:00Z"
@@ -5353,7 +5454,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T12:27:17+00:00",
    "episode_started_utc": "2026-12-24T08:00:00Z",
-   "candles_since_start": 18,
+   "candles_since_start": 19,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -5374,7 +5475,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T12:27:17+00:00",
    "episode_started_utc": "2026-12-24T08:00:00Z",
-   "candles_since_start": 18,
+   "candles_since_start": 19,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-24T16:00:00Z"
@@ -5395,7 +5496,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T16:27:43+00:00",
    "episode_started_utc": "2026-12-24T12:00:00Z",
-   "candles_since_start": 17,
+   "candles_since_start": 18,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-26T04:00:00Z"
@@ -5416,7 +5517,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T20:27:35+00:00",
    "episode_started_utc": "2026-12-24T16:00:00Z",
-   "candles_since_start": 16,
+   "candles_since_start": 17,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T20:00:00Z"
@@ -5479,7 +5580,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T00:27:32+00:00",
    "episode_started_utc": "2026-12-24T20:00:00Z",
-   "candles_since_start": 15,
+   "candles_since_start": 16,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T12:00:00Z"
@@ -5500,7 +5601,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T00:27:32+00:00",
    "episode_started_utc": "2026-12-24T20:00:00Z",
-   "candles_since_start": 15,
+   "candles_since_start": 16,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T12:00:00Z"
@@ -5521,7 +5622,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T00:27:32+00:00",
    "episode_started_utc": "2026-12-24T20:00:00Z",
-   "candles_since_start": 15,
+   "candles_since_start": 16,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T00:00:00Z"
@@ -5563,7 +5664,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T08:27:33+00:00",
    "episode_started_utc": "2026-12-25T04:00:00Z",
-   "candles_since_start": 13,
+   "candles_since_start": 14,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T16:00:00Z"
@@ -5626,7 +5727,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 9,
+   "candles_since_start": 10,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -5647,7 +5748,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 9,
+   "candles_since_start": 10,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -5668,7 +5769,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 9,
+   "candles_since_start": 10,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -5689,7 +5790,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 9,
+   "candles_since_start": 10,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T12:00:00Z"
@@ -5710,7 +5811,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 9,
+   "candles_since_start": 10,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -5752,7 +5853,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T04:27:33+00:00",
    "episode_started_utc": "2026-12-26T00:00:00Z",
-   "candles_since_start": 8,
+   "candles_since_start": 9,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T04:00:00Z"
@@ -5773,7 +5874,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T04:27:33+00:00",
    "episode_started_utc": "2026-12-26T00:00:00Z",
-   "candles_since_start": 8,
+   "candles_since_start": 9,
    "status": "active",
    "reason": null,
    "ended_candle_utc": null
@@ -5794,7 +5895,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T12:27:21+00:00",
    "episode_started_utc": "2026-12-26T08:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "active",
    "reason": null,
    "ended_candle_utc": null
@@ -5815,7 +5916,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T16:27:09+00:00",
    "episode_started_utc": "2026-12-26T12:00:00Z",
-   "candles_since_start": 5,
+   "candles_since_start": 6,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T16:00:00Z"
@@ -5836,7 +5937,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T16:27:09+00:00",
    "episode_started_utc": "2026-12-26T12:00:00Z",
-   "candles_since_start": 5,
+   "candles_since_start": 6,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-27T08:00:00Z"
@@ -5857,7 +5958,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T20:16:11+00:00",
    "episode_started_utc": "2026-12-26T16:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T20:00:00Z"
@@ -5878,7 +5979,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T20:16:11+00:00",
    "episode_started_utc": "2026-12-26T16:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -5920,7 +6021,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 3,
+   "candles_since_start": 4,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -5941,7 +6042,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 3,
+   "candles_since_start": 4,
    "status": "active",
    "reason": null,
    "ended_candle_utc": null
@@ -5962,7 +6063,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 3,
+   "candles_since_start": 4,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -5983,7 +6084,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T04:27:16+00:00",
    "episode_started_utc": "2026-12-27T00:00:00Z",
-   "candles_since_start": 2,
+   "candles_since_start": 3,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-27T08:00:00Z"
@@ -6004,7 +6105,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T04:27:16+00:00",
    "episode_started_utc": "2026-12-27T00:00:00Z",
-   "candles_since_start": 2,
+   "candles_since_start": 3,
    "status": "active",
    "reason": null,
    "ended_candle_utc": null
@@ -6025,7 +6126,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T04:27:16+00:00",
    "episode_started_utc": "2026-12-27T00:00:00Z",
-   "candles_since_start": 2,
+   "candles_since_start": 3,
    "status": "active",
    "reason": null,
    "ended_candle_utc": null
@@ -6046,7 +6147,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T08:27:30+00:00",
    "episode_started_utc": "2026-12-27T04:00:00Z",
-   "candles_since_start": 1,
+   "candles_since_start": 2,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T08:00:00Z"
@@ -6067,8 +6168,8 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 0,
-   "status": "new",
+   "candles_since_start": 1,
+   "status": "active",
    "reason": null,
    "ended_candle_utc": null
   },
@@ -6088,10 +6189,10 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 0,
-   "status": "new",
-   "reason": null,
-   "ended_candle_utc": null
+   "candles_since_start": 1,
+   "status": "ended",
+   "reason": "invalidated",
+   "ended_candle_utc": "2026-12-27T12:00:00Z"
   },
   {
    "signal_id": "c54b0c3a9f1c95c2",
@@ -6109,8 +6210,8 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 0,
-   "status": "new",
+   "candles_since_start": 1,
+   "status": "active",
    "reason": null,
    "ended_candle_utc": null
   },
@@ -6130,10 +6231,10 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 0,
-   "status": "new",
-   "reason": null,
-   "ended_candle_utc": null
+   "candles_since_start": 1,
+   "status": "ended",
+   "reason": "invalidated",
+   "ended_candle_utc": "2026-12-27T12:00:00Z"
   },
   {
    "signal_id": "3e20e9c70a73ef74",
@@ -6151,8 +6252,8 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 0,
-   "status": "new",
+   "candles_since_start": 1,
+   "status": "active",
    "reason": null,
    "ended_candle_utc": null
   },
@@ -6172,8 +6273,8 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 0,
-   "status": "new",
+   "candles_since_start": 1,
+   "status": "active",
    "reason": null,
    "ended_candle_utc": null
   },
@@ -6193,8 +6294,8 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 0,
-   "status": "new",
+   "candles_since_start": 1,
+   "status": "active",
    "reason": null,
    "ended_candle_utc": null
   },
@@ -6214,8 +6315,8 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 0,
-   "status": "new",
+   "candles_since_start": 1,
+   "status": "active",
    "reason": null,
    "ended_candle_utc": null
   },
@@ -6235,6 +6336,132 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
+   "candles_since_start": 1,
+   "status": "ended",
+   "reason": "invalidated",
+   "ended_candle_utc": "2026-12-27T12:00:00Z"
+  },
+  {
+   "signal_id": "8690e3ee0b877825",
+   "origin": "live_new",
+   "symbol": "ENAUSDT",
+   "timeframe": "4h",
+   "strategy": "A-SMA50PB",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.1295",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.12355644",
+   "breakout_level": "",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-27T16:27:29+00:00",
+   "episode_started_utc": "2026-12-27T12:00:00Z",
+   "candles_since_start": 0,
+   "status": "new",
+   "reason": null,
+   "ended_candle_utc": null
+  },
+  {
+   "signal_id": "da966e4da3df511e",
+   "origin": "live_new",
+   "symbol": "HBARUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.04747",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.047189",
+   "breakout_level": "0.04862",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-27T16:27:29+00:00",
+   "episode_started_utc": "2026-12-27T12:00:00Z",
+   "candles_since_start": 0,
+   "status": "new",
+   "reason": null,
+   "ended_candle_utc": null
+  },
+  {
+   "signal_id": "0a86846b63080dee",
+   "origin": "live_new",
+   "symbol": "HYPEUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "69.63",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "69.486",
+   "breakout_level": "71.0",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-27T16:27:29+00:00",
+   "episode_started_utc": "2026-12-27T12:00:00Z",
+   "candles_since_start": 0,
+   "status": "new",
+   "reason": null,
+   "ended_candle_utc": null
+  },
+  {
+   "signal_id": "29a52bb8a139da21",
+   "origin": "live_new",
+   "symbol": "SOLUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "60.77",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "60.688",
+   "breakout_level": "62.69",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-27T16:27:29+00:00",
+   "episode_started_utc": "2026-12-27T12:00:00Z",
+   "candles_since_start": 0,
+   "status": "new",
+   "reason": null,
+   "ended_candle_utc": null
+  },
+  {
+   "signal_id": "4eebe12e481bfae0",
+   "origin": "live_new",
+   "symbol": "UNIUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "4.647",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "4.4921",
+   "breakout_level": "4.739",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-27T16:27:29+00:00",
+   "episode_started_utc": "2026-12-27T12:00:00Z",
+   "candles_since_start": 0,
+   "status": "new",
+   "reason": null,
+   "ended_candle_utc": null
+  },
+  {
+   "signal_id": "941505c4b77ece8d",
+   "origin": "live_new",
+   "symbol": "ZECUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "811.2",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "800.86",
+   "breakout_level": "840.51871405",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-27T16:27:29+00:00",
+   "episode_started_utc": "2026-12-27T12:00:00Z",
    "candles_since_start": 0,
    "status": "new",
    "reason": null,
@@ -6258,7 +6485,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T00:27:36+00:00",
    "episode_started_utc": "2026-12-19T20:00:00Z",
-   "candles_since_start": 45,
+   "candles_since_start": 46,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-21T16:00:00Z"
@@ -6279,7 +6506,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T08:27:05+00:00",
    "episode_started_utc": "2026-12-20T04:00:00Z",
-   "candles_since_start": 43,
+   "candles_since_start": 44,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-21T00:00:00Z"
@@ -6300,7 +6527,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T16:27:13+00:00",
    "episode_started_utc": "2026-12-20T12:00:00Z",
-   "candles_since_start": 41,
+   "candles_since_start": 42,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-20T20:00:00Z"
@@ -6321,7 +6548,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T20:13:41+00:00",
    "episode_started_utc": "2026-12-20T16:00:00Z",
-   "candles_since_start": 40,
+   "candles_since_start": 41,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-20T20:00:00Z"
@@ -6342,7 +6569,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T20:13:41+00:00",
    "episode_started_utc": "2026-12-20T16:00:00Z",
-   "candles_since_start": 40,
+   "candles_since_start": 41,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-20T20:00:00Z"
@@ -6363,7 +6590,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-20T20:13:41+00:00",
    "episode_started_utc": "2026-12-20T16:00:00Z",
-   "candles_since_start": 40,
+   "candles_since_start": 41,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-20T20:00:00Z"
@@ -6405,7 +6632,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-23T00:27:39+00:00",
    "episode_started_utc": "2026-12-22T20:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-24T12:00:00Z"
@@ -6447,7 +6674,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-23T04:27:24+00:00",
    "episode_started_utc": "2026-12-23T00:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T12:00:00Z"
@@ -6468,7 +6695,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-23T12:27:31+00:00",
    "episode_started_utc": "2026-12-23T08:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-23T16:00:00Z"
@@ -6489,7 +6716,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-23T23:34:41+00:00",
    "episode_started_utc": "2026-12-23T16:00:00Z",
-   "candles_since_start": 22,
+   "candles_since_start": 23,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-25T08:00:00Z"
@@ -6510,7 +6737,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T20:00:00Z"
@@ -6552,7 +6779,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-25T04:00:00Z"
@@ -6573,7 +6800,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-24T16:00:00Z"
@@ -6594,7 +6821,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-24T08:00:00Z"
@@ -6615,7 +6842,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T20:00:00Z"
@@ -6636,7 +6863,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T00:27:19+00:00",
    "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 21,
+   "candles_since_start": 22,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T16:00:00Z"
@@ -6657,7 +6884,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T04:27:10+00:00",
    "episode_started_utc": "2026-12-24T00:00:00Z",
-   "candles_since_start": 20,
+   "candles_since_start": 21,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-24T16:00:00Z"
@@ -6678,7 +6905,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T08:27:23+00:00",
    "episode_started_utc": "2026-12-24T04:00:00Z",
-   "candles_since_start": 19,
+   "candles_since_start": 20,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T20:00:00Z"
@@ -6699,7 +6926,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T08:27:23+00:00",
    "episode_started_utc": "2026-12-24T04:00:00Z",
-   "candles_since_start": 19,
+   "candles_since_start": 20,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-24T12:00:00Z"
@@ -6720,7 +6947,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T12:27:17+00:00",
    "episode_started_utc": "2026-12-24T08:00:00Z",
-   "candles_since_start": 18,
+   "candles_since_start": 19,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -6741,7 +6968,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T12:27:17+00:00",
    "episode_started_utc": "2026-12-24T08:00:00Z",
-   "candles_since_start": 18,
+   "candles_since_start": 19,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-24T16:00:00Z"
@@ -6762,7 +6989,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T16:27:43+00:00",
    "episode_started_utc": "2026-12-24T12:00:00Z",
-   "candles_since_start": 17,
+   "candles_since_start": 18,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-26T04:00:00Z"
@@ -6783,7 +7010,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T20:27:35+00:00",
    "episode_started_utc": "2026-12-24T16:00:00Z",
-   "candles_since_start": 16,
+   "candles_since_start": 17,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-24T20:00:00Z"
@@ -6825,7 +7052,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T00:27:32+00:00",
    "episode_started_utc": "2026-12-24T20:00:00Z",
-   "candles_since_start": 15,
+   "candles_since_start": 16,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T12:00:00Z"
@@ -6846,7 +7073,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T00:27:32+00:00",
    "episode_started_utc": "2026-12-24T20:00:00Z",
-   "candles_since_start": 15,
+   "candles_since_start": 16,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T12:00:00Z"
@@ -6867,7 +7094,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T00:27:32+00:00",
    "episode_started_utc": "2026-12-24T20:00:00Z",
-   "candles_since_start": 15,
+   "candles_since_start": 16,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T00:00:00Z"
@@ -6888,7 +7115,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T08:27:33+00:00",
    "episode_started_utc": "2026-12-25T04:00:00Z",
-   "candles_since_start": 13,
+   "candles_since_start": 14,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T16:00:00Z"
@@ -6930,7 +7157,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 9,
+   "candles_since_start": 10,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -6951,7 +7178,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 9,
+   "candles_since_start": 10,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -6972,7 +7199,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 9,
+   "candles_since_start": 10,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -6993,7 +7220,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 9,
+   "candles_since_start": 10,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T12:00:00Z"
@@ -7014,7 +7241,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 9,
+   "candles_since_start": 10,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -7035,7 +7262,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T04:27:33+00:00",
    "episode_started_utc": "2026-12-26T00:00:00Z",
-   "candles_since_start": 8,
+   "candles_since_start": 9,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T04:00:00Z"
@@ -7056,7 +7283,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T16:27:09+00:00",
    "episode_started_utc": "2026-12-26T12:00:00Z",
-   "candles_since_start": 5,
+   "candles_since_start": 6,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T16:00:00Z"
@@ -7077,7 +7304,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T16:27:09+00:00",
    "episode_started_utc": "2026-12-26T12:00:00Z",
-   "candles_since_start": 5,
+   "candles_since_start": 6,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-27T08:00:00Z"
@@ -7098,7 +7325,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T20:16:11+00:00",
    "episode_started_utc": "2026-12-26T16:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T20:00:00Z"
@@ -7119,7 +7346,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T20:16:11+00:00",
    "episode_started_utc": "2026-12-26T16:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -7140,7 +7367,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 3,
+   "candles_since_start": 4,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -7161,7 +7388,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 3,
+   "candles_since_start": 4,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -7182,7 +7409,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T04:27:16+00:00",
    "episode_started_utc": "2026-12-27T00:00:00Z",
-   "candles_since_start": 2,
+   "candles_since_start": 3,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-27T08:00:00Z"
@@ -7203,10 +7430,73 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T08:27:30+00:00",
    "episode_started_utc": "2026-12-27T04:00:00Z",
-   "candles_since_start": 1,
+   "candles_since_start": 2,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T08:00:00Z"
+  },
+  {
+   "signal_id": "de1a41562134ed8d",
+   "origin": "live_new",
+   "symbol": "ALGOUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.1108",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.108725",
+   "breakout_level": "0.1147",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-27T12:27:05+00:00",
+   "episode_started_utc": "2026-12-27T08:00:00Z",
+   "candles_since_start": 1,
+   "status": "ended",
+   "reason": "invalidated",
+   "ended_candle_utc": "2026-12-27T12:00:00Z"
+  },
+  {
+   "signal_id": "590c33411c9bb282",
+   "origin": "live_new",
+   "symbol": "ENAUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.1301",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.129775",
+   "breakout_level": "0.1368",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-27T12:27:05+00:00",
+   "episode_started_utc": "2026-12-27T08:00:00Z",
+   "candles_since_start": 1,
+   "status": "ended",
+   "reason": "invalidated",
+   "ended_candle_utc": "2026-12-27T12:00:00Z"
+  },
+  {
+   "signal_id": "1316ff036df424dd",
+   "origin": "live_new",
+   "symbol": "XRPUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "0.8088",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "0.8081",
+   "breakout_level": "0.8329",
+   "high_risk": "False",
+   "detected_at_utc": "2026-12-27T12:27:05+00:00",
+   "episode_started_utc": "2026-12-27T08:00:00Z",
+   "candles_since_start": 1,
+   "status": "ended",
+   "reason": "invalidated",
+   "ended_candle_utc": "2026-12-27T12:00:00Z"
   }
  ],
  "lifecycle_unknown": [
@@ -9859,10 +10149,10 @@
  ],
  "run_stats": {
   "journal_added": {
-   "live_new": 9
+   "live_new": 6
   },
   "episodes_ended_new": 3,
-  "notifications_queued": 9,
+  "notifications_queued": 6,
   "notifications_sent": 0,
   "full_history_report": true
  }
