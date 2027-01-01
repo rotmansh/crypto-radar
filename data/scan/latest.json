@@ -1,10 +1,10 @@
 {
- "run": "2027-01-01-run-53061929545",
- "generated_utc": "2027-01-01T00:27:26+00:00",
+ "run": "2027-01-01-run-53088184056",
+ "generated_utc": "2027-01-01T04:27:30+00:00",
  "source": "binance",
- "code_commit": "b46974b79b23",
- "data_fingerprint": "fc8da2816525cc50",
- "universe_snapshot": "2027-01-01-run-53061929545.csv",
+ "code_commit": "6e855436715a",
+ "data_fingerprint": "f636e0ac31733ca8",
+ "universe_snapshot": "2027-01-01-run-53088184056.csv",
  "universe_size": 30,
  "high_risk_stop_pct": 10.0,
  "btc_regime": {
@@ -80,9 +80,9 @@
      "member": true,
      "partial_in_window": false,
      "median_qvol_30d": 7157799.0,
-     "spread_pct": 0.021148355715338924,
-     "depth_bid_1pct_usd": 96659.34303999999,
-     "depth_ask_1pct_usd": 94672.61035999999,
+     "spread_pct": 0.010642260416117827,
+     "depth_bid_1pct_usd": 116886.92602,
+     "depth_ask_1pct_usd": 66953.07987,
      "liquidity_warnings": [],
      "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 8.89 (נדרש ≤ 15) · סגירה 94.66 מול SMA20 92.642 · רמת פריצה 100.02, במרחק 5.66% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
@@ -176,36 +176,36 @@
    "signals": [],
    "watch": [
     {
-     "symbol": "TRXUSDT",
-     "base": "TRX",
+     "symbol": "SOLUSDT",
+     "base": "SOL",
      "timeframe": "4h",
      "strategy": "B-BBSQ",
      "strategy_version": "1.0.0",
      "params_hash": "9bbcd16acf0c",
      "state": "WATCH",
-     "candle_open_utc": "2026-12-31T20:00:00Z",
-     "candle_close_utc": "2027-01-01T00:00:00Z",
-     "ref_price": 0.2864,
+     "candle_open_utc": "2027-01-01T00:00:00Z",
+     "candle_close_utc": "2027-01-01T04:00:00Z",
+     "ref_price": 60.02,
      "stop": null,
      "target": null,
      "rr": null,
      "rr_note": "יחושב רק לאיתות מאושר",
      "risk_pct_to_stop": null,
      "high_risk": false,
-     "watch_invalidation": 0.286145,
-     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.2861 מבטלת את ההתראה",
-     "breakout_level": 0.2877,
-     "atr_pct": 0.38108581,
-     "realized_vol_30": 0.09566928,
-     "history_candles": 18745,
+     "watch_invalidation": 59.955,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 59.955 מבטלת את ההתראה",
+     "breakout_level": 63.07,
+     "atr_pct": 2.02533184,
+     "realized_vol_30": 0.53573418,
+     "history_candles": 14004,
      "member": true,
      "partial_in_window": false,
-     "median_qvol_30d": 21084739.0,
-     "spread_pct": 0.03494670627292992,
-     "depth_bid_1pct_usd": 1149112.79119,
-     "depth_ask_1pct_usd": 699568.97763,
+     "median_qvol_30d": 180664688.0,
+     "spread_pct": 0.016687526074256172,
+     "depth_bid_1pct_usd": 1504532.65851,
+     "depth_ask_1pct_usd": 2257748.81788,
      "liquidity_warnings": [],
-     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 6.11 (נדרש ≤ 15) · סגירה 0.2864 מול SMA20 0.2861 · רמת פריצה 0.2877, במרחק 0.45% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 6.67 (נדרש ≤ 15) · סגירה 60.02 מול SMA20 59.955 · רמת פריצה 63.07, במרחק 5.08% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
      "rules": [
       {
        "rule": "squeeze_recent",
@@ -213,7 +213,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 6.11 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 6.67 (נדרש ≤ 15)"
       },
       {
        "rule": "above_mid",
@@ -221,7 +221,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "סגירה 0.2864 מול SMA20 0.2861"
+       "detail_he": "סגירה 60.02 מול SMA20 59.955"
       },
       {
        "rule": "below_level",
@@ -229,7 +229,7 @@
        "met": true,
        "in_watch": true,
        "in_signal": false,
-       "detail_he": "רמת פריצה 0.2877, במרחק 0.45% מהסגירה"
+       "detail_he": "רמת פריצה 63.07, במרחק 5.08% מהסגירה"
       },
       {
        "rule": "squeeze_prior",
@@ -237,7 +237,7 @@
        "met": true,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 7.22 (נדרש ≤ 15)"
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 10.00 (נדרש ≤ 15)"
       },
       {
        "rule": "close_above_upper",
@@ -245,7 +245,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.2864 מול רצועה עליונה 0.2877"
+       "detail_he": "סגירה 60.02 מול רצועה עליונה 61.3231"
       },
       {
        "rule": "close_above_range",
@@ -253,7 +253,7 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "סגירה 0.2864 מול שיא הטווח 0.2877"
+       "detail_he": "סגירה 60.02 מול שיא הטווח 63.07"
       },
       {
        "rule": "volume_surge",
@@ -261,7 +261,109 @@
        "met": false,
        "in_watch": false,
        "in_signal": true,
-       "detail_he": "נפח פי 0.44 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+       "detail_he": "נפח פי 0.51 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
+      },
+      {
+       "rule": "complete",
+       "label_he": "נר הפריצה שלם",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נר שלם"
+      }
+     ],
+     "episode_started_utc": "2027-01-01T00:00:00Z",
+     "signal_id": "5e1ab8d81b675918",
+     "lifecycle": "new",
+     "first_seen_utc": "2027-01-01T04:27:30+00:00"
+    },
+    {
+     "symbol": "TRXUSDT",
+     "base": "TRX",
+     "timeframe": "4h",
+     "strategy": "B-BBSQ",
+     "strategy_version": "1.0.0",
+     "params_hash": "9bbcd16acf0c",
+     "state": "WATCH",
+     "candle_open_utc": "2027-01-01T00:00:00Z",
+     "candle_close_utc": "2027-01-01T04:00:00Z",
+     "ref_price": 0.2866,
+     "stop": null,
+     "target": null,
+     "rr": null,
+     "rr_note": "יחושב רק לאיתות מאושר",
+     "risk_pct_to_stop": null,
+     "high_risk": false,
+     "watch_invalidation": 0.28627,
+     "watch_invalidation_he": "סגירה מתחת לרצועה האמצעית 0.2863 מבטלת את ההתראה",
+     "breakout_level": 0.2877,
+     "atr_pct": 0.37106437,
+     "realized_vol_30": 0.0941417,
+     "history_candles": 18746,
+     "member": true,
+     "partial_in_window": false,
+     "median_qvol_30d": 21084739.0,
+     "spread_pct": 0.03493449781659004,
+     "depth_bid_1pct_usd": 853807.47965,
+     "depth_ask_1pct_usd": 722629.49656,
+     "liquidity_warnings": [],
+     "reason_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 5.00 (נדרש ≤ 15) · סגירה 0.2866 מול SMA20 0.2863 · רמת פריצה 0.2877, במרחק 0.38% מהסגירה · חסר לאישור: סגירה מעל הרצועה העליונה, סגירה מעל שיא 20 הנרות, נפח ≥ 1.5× הממוצע",
+     "rules": [
+      {
+       "rule": "squeeze_recent",
+       "label_he": "התכנסות ב-3 הנרות האחרונים",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-3 נרות: 5.00 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "above_mid",
+       "label_he": "סגירה מעל הרצועה האמצעית",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "סגירה 0.2866 מול SMA20 0.2863"
+      },
+      {
+       "rule": "below_level",
+       "label_he": "עדיין לא פרץ",
+       "met": true,
+       "in_watch": true,
+       "in_signal": false,
+       "detail_he": "רמת פריצה 0.2877, במרחק 0.38% מהסגירה"
+      },
+      {
+       "rule": "squeeze_prior",
+       "label_he": "התכנסות ב-5 הנרות שלפני הפריצה",
+       "met": true,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "אחוזון רוחב הרצועה הנמוך ב-5 הנרות הקודמים: 6.11 (נדרש ≤ 15)"
+      },
+      {
+       "rule": "close_above_upper",
+       "label_he": "סגירה מעל הרצועה העליונה",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 0.2866 מול רצועה עליונה 0.2875"
+      },
+      {
+       "rule": "close_above_range",
+       "label_he": "סגירה מעל שיא 20 הנרות",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "סגירה 0.2866 מול שיא הטווח 0.2877"
+      },
+      {
+       "rule": "volume_surge",
+       "label_he": "נפח ≥ 1.5× הממוצע",
+       "met": false,
+       "in_watch": false,
+       "in_signal": true,
+       "detail_he": "נפח פי 0.77 מהממוצע של 20 הנרות הקודמים (נדרש ≥ 1.5)"
       },
       {
        "rule": "complete",
@@ -3474,7 +3576,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-23T23:34:41+00:00",
    "episode_started_utc": "2026-12-23T16:00:00Z",
-   "candles_since_start": 49,
+   "candles_since_start": 50,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-25T08:00:00Z"
@@ -3543,27 +3645,6 @@
    "ended_candle_utc": "2026-12-26T00:00:00Z"
   },
   {
-   "signal_id": "24d0482e9ce8f659",
-   "origin": "live_new",
-   "symbol": "AAVEUSDT",
-   "timeframe": "4h",
-   "strategy": "B-BBSQ",
-   "strategy_version": "1.0.0",
-   "type": "WATCH",
-   "ref_price": "92.42",
-   "stop": "",
-   "target": "",
-   "watch_invalidation": "92.041",
-   "breakout_level": "97.52",
-   "high_risk": "False",
-   "detected_at_utc": "2026-12-24T00:27:19+00:00",
-   "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 48,
-   "status": "ended",
-   "reason": "conditions_ended",
-   "ended_candle_utc": "2026-12-25T04:00:00Z"
-  },
-  {
    "signal_id": "e5ecd91b71b2c225",
    "origin": "live_new",
    "symbol": "INJUSDT",
@@ -3621,7 +3702,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T16:27:43+00:00",
    "episode_started_utc": "2026-12-24T12:00:00Z",
-   "candles_since_start": 44,
+   "candles_since_start": 45,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-26T04:00:00Z"
@@ -3642,7 +3723,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T00:27:32+00:00",
    "episode_started_utc": "2026-12-24T20:00:00Z",
-   "candles_since_start": 42,
+   "candles_since_start": 43,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T12:00:00Z"
@@ -3663,7 +3744,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T00:27:32+00:00",
    "episode_started_utc": "2026-12-24T20:00:00Z",
-   "candles_since_start": 42,
+   "candles_since_start": 43,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T12:00:00Z"
@@ -3705,7 +3786,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T08:27:33+00:00",
    "episode_started_utc": "2026-12-25T04:00:00Z",
-   "candles_since_start": 40,
+   "candles_since_start": 41,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T16:00:00Z"
@@ -3768,7 +3849,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 36,
+   "candles_since_start": 37,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -3789,7 +3870,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 36,
+   "candles_since_start": 37,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -3810,7 +3891,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 36,
+   "candles_since_start": 37,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -3831,7 +3912,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 36,
+   "candles_since_start": 37,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T12:00:00Z"
@@ -3852,7 +3933,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 36,
+   "candles_since_start": 37,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -3894,7 +3975,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T04:27:33+00:00",
    "episode_started_utc": "2026-12-26T00:00:00Z",
-   "candles_since_start": 35,
+   "candles_since_start": 36,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T04:00:00Z"
@@ -3915,7 +3996,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T04:27:33+00:00",
    "episode_started_utc": "2026-12-26T00:00:00Z",
-   "candles_since_start": 35,
+   "candles_since_start": 36,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-28T00:00:00Z"
@@ -3957,7 +4038,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T16:27:09+00:00",
    "episode_started_utc": "2026-12-26T12:00:00Z",
-   "candles_since_start": 32,
+   "candles_since_start": 33,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T16:00:00Z"
@@ -3978,7 +4059,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T16:27:09+00:00",
    "episode_started_utc": "2026-12-26T12:00:00Z",
-   "candles_since_start": 32,
+   "candles_since_start": 33,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-27T08:00:00Z"
@@ -3999,7 +4080,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T20:16:11+00:00",
    "episode_started_utc": "2026-12-26T16:00:00Z",
-   "candles_since_start": 31,
+   "candles_since_start": 32,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T20:00:00Z"
@@ -4020,7 +4101,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T20:16:11+00:00",
    "episode_started_utc": "2026-12-26T16:00:00Z",
-   "candles_since_start": 31,
+   "candles_since_start": 32,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -4062,7 +4143,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 30,
+   "candles_since_start": 31,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -4083,7 +4164,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 30,
+   "candles_since_start": 31,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4104,7 +4185,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 30,
+   "candles_since_start": 31,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -4125,7 +4206,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T04:27:16+00:00",
    "episode_started_utc": "2026-12-27T00:00:00Z",
-   "candles_since_start": 29,
+   "candles_since_start": 30,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-27T08:00:00Z"
@@ -4146,7 +4227,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T04:27:16+00:00",
    "episode_started_utc": "2026-12-27T00:00:00Z",
-   "candles_since_start": 29,
+   "candles_since_start": 30,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4167,7 +4248,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T04:27:16+00:00",
    "episode_started_utc": "2026-12-27T00:00:00Z",
-   "candles_since_start": 29,
+   "candles_since_start": 30,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4209,7 +4290,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-28T00:00:00Z"
@@ -4230,7 +4311,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T12:00:00Z"
@@ -4251,7 +4332,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4272,7 +4353,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T12:00:00Z"
@@ -4293,7 +4374,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4314,7 +4395,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4335,7 +4416,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-27T16:00:00Z"
@@ -4356,7 +4437,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-28T04:00:00Z"
@@ -4377,7 +4458,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T12:00:00Z"
@@ -4398,7 +4479,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-27T16:00:00Z"
@@ -4419,7 +4500,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4440,7 +4521,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4461,7 +4542,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4482,7 +4563,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-28T04:00:00Z"
@@ -4503,7 +4584,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4524,7 +4605,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T20:27:16+00:00",
    "episode_started_utc": "2026-12-27T16:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4545,7 +4626,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T20:27:16+00:00",
    "episode_started_utc": "2026-12-27T16:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -4566,7 +4647,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T20:27:16+00:00",
    "episode_started_utc": "2026-12-27T16:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-28T04:00:00Z"
@@ -4587,7 +4668,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-28T00:27:09+00:00",
    "episode_started_utc": "2026-12-27T20:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-28T04:00:00Z"
@@ -4608,7 +4689,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-28T00:27:09+00:00",
    "episode_started_utc": "2026-12-27T20:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-28T04:00:00Z"
@@ -4650,7 +4731,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T00:27:58+00:00",
    "episode_started_utc": "2026-12-28T20:00:00Z",
-   "candles_since_start": 18,
+   "candles_since_start": 19,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-29T00:00:00Z"
@@ -4671,7 +4752,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T00:27:58+00:00",
    "episode_started_utc": "2026-12-28T20:00:00Z",
-   "candles_since_start": 18,
+   "candles_since_start": 19,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-29T00:00:00Z"
@@ -4692,7 +4773,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T00:27:58+00:00",
    "episode_started_utc": "2026-12-28T20:00:00Z",
-   "candles_since_start": 18,
+   "candles_since_start": 19,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-29T12:00:00Z"
@@ -4713,7 +4794,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T04:27:15+00:00",
    "episode_started_utc": "2026-12-29T00:00:00Z",
-   "candles_since_start": 17,
+   "candles_since_start": 18,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-29T16:00:00Z"
@@ -4734,7 +4815,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T04:27:15+00:00",
    "episode_started_utc": "2026-12-29T00:00:00Z",
-   "candles_since_start": 17,
+   "candles_since_start": 18,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-29T04:00:00Z"
@@ -4755,7 +4836,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T08:50:25+00:00",
    "episode_started_utc": "2026-12-29T04:00:00Z",
-   "candles_since_start": 16,
+   "candles_since_start": 17,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-29T08:00:00Z"
@@ -4776,7 +4857,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T08:50:25+00:00",
    "episode_started_utc": "2026-12-29T04:00:00Z",
-   "candles_since_start": 16,
+   "candles_since_start": 17,
    "status": "active",
    "reason": null,
    "ended_candle_utc": null
@@ -4797,7 +4878,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T16:27:08+00:00",
    "episode_started_utc": "2026-12-29T12:00:00Z",
-   "candles_since_start": 14,
+   "candles_since_start": 15,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-31T04:00:00Z"
@@ -4818,7 +4899,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T20:27:15+00:00",
    "episode_started_utc": "2026-12-29T16:00:00Z",
-   "candles_since_start": 13,
+   "candles_since_start": 14,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-30T00:00:00Z"
@@ -4839,7 +4920,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-30T08:27:37+00:00",
    "episode_started_utc": "2026-12-30T04:00:00Z",
-   "candles_since_start": 10,
+   "candles_since_start": 11,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-30T16:00:00Z"
@@ -4860,7 +4941,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-30T08:27:37+00:00",
    "episode_started_utc": "2026-12-30T04:00:00Z",
-   "candles_since_start": 10,
+   "candles_since_start": 11,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-30T16:00:00Z"
@@ -4881,7 +4962,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-30T08:27:37+00:00",
    "episode_started_utc": "2026-12-30T04:00:00Z",
-   "candles_since_start": 10,
+   "candles_since_start": 11,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-30T16:00:00Z"
@@ -4986,7 +5067,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T00:27:43+00:00",
    "episode_started_utc": "2026-12-30T20:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-31T00:00:00Z"
@@ -5007,7 +5088,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T00:27:43+00:00",
    "episode_started_utc": "2026-12-30T20:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-31T12:00:00Z"
@@ -5028,7 +5109,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T00:27:43+00:00",
    "episode_started_utc": "2026-12-30T20:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-31T00:00:00Z"
@@ -5049,7 +5130,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T00:27:43+00:00",
    "episode_started_utc": "2026-12-30T20:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-31T16:00:00Z"
@@ -5070,7 +5151,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T00:27:43+00:00",
    "episode_started_utc": "2026-12-30T20:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-31T16:00:00Z"
@@ -5091,7 +5172,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T04:27:26+00:00",
    "episode_started_utc": "2026-12-31T00:00:00Z",
-   "candles_since_start": 5,
+   "candles_since_start": 6,
    "status": "active",
    "reason": null,
    "ended_candle_utc": null
@@ -5112,7 +5193,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T04:27:26+00:00",
    "episode_started_utc": "2026-12-31T00:00:00Z",
-   "candles_since_start": 5,
+   "candles_since_start": 6,
    "status": "active",
    "reason": null,
    "ended_candle_utc": null
@@ -5133,7 +5214,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T04:27:26+00:00",
    "episode_started_utc": "2026-12-31T00:00:00Z",
-   "candles_since_start": 5,
+   "candles_since_start": 6,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-31T08:00:00Z"
@@ -5154,7 +5235,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T04:27:26+00:00",
    "episode_started_utc": "2026-12-31T00:00:00Z",
-   "candles_since_start": 5,
+   "candles_since_start": 6,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-31T04:00:00Z"
@@ -5175,7 +5256,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T08:27:17+00:00",
    "episode_started_utc": "2026-12-31T04:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-31T12:00:00Z"
@@ -5196,7 +5277,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T08:27:17+00:00",
    "episode_started_utc": "2026-12-31T04:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-31T12:00:00Z"
@@ -5217,7 +5298,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T08:27:17+00:00",
    "episode_started_utc": "2026-12-31T04:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-31T12:00:00Z"
@@ -5238,10 +5319,31 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T20:27:24+00:00",
    "episode_started_utc": "2026-12-31T16:00:00Z",
-   "candles_since_start": 1,
+   "candles_since_start": 2,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-31T20:00:00Z"
+  },
+  {
+   "signal_id": "5e1ab8d81b675918",
+   "origin": "live_new",
+   "symbol": "SOLUSDT",
+   "timeframe": "4h",
+   "strategy": "B-BBSQ",
+   "strategy_version": "1.0.0",
+   "type": "WATCH",
+   "ref_price": "60.02",
+   "stop": "",
+   "target": "",
+   "watch_invalidation": "59.955",
+   "breakout_level": "63.07",
+   "high_risk": "False",
+   "detected_at_utc": "2027-01-01T04:27:30+00:00",
+   "episode_started_utc": "2027-01-01T00:00:00Z",
+   "candles_since_start": 0,
+   "status": "new",
+   "reason": null,
+   "ended_candle_utc": null
   }
  ],
  "lifecycle_ended": [
@@ -5303,7 +5405,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-23T23:34:41+00:00",
    "episode_started_utc": "2026-12-23T16:00:00Z",
-   "candles_since_start": 49,
+   "candles_since_start": 50,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-25T08:00:00Z"
@@ -5351,27 +5453,6 @@
    "ended_candle_utc": "2026-12-26T00:00:00Z"
   },
   {
-   "signal_id": "24d0482e9ce8f659",
-   "origin": "live_new",
-   "symbol": "AAVEUSDT",
-   "timeframe": "4h",
-   "strategy": "B-BBSQ",
-   "strategy_version": "1.0.0",
-   "type": "WATCH",
-   "ref_price": "92.42",
-   "stop": "",
-   "target": "",
-   "watch_invalidation": "92.041",
-   "breakout_level": "97.52",
-   "high_risk": "False",
-   "detected_at_utc": "2026-12-24T00:27:19+00:00",
-   "episode_started_utc": "2026-12-23T20:00:00Z",
-   "candles_since_start": 48,
-   "status": "ended",
-   "reason": "conditions_ended",
-   "ended_candle_utc": "2026-12-25T04:00:00Z"
-  },
-  {
    "signal_id": "b9d2ceafb04991e7",
    "origin": "live_new",
    "symbol": "HBARUSDT",
@@ -5387,7 +5468,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-24T16:27:43+00:00",
    "episode_started_utc": "2026-12-24T12:00:00Z",
-   "candles_since_start": 44,
+   "candles_since_start": 45,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-26T04:00:00Z"
@@ -5408,7 +5489,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T00:27:32+00:00",
    "episode_started_utc": "2026-12-24T20:00:00Z",
-   "candles_since_start": 42,
+   "candles_since_start": 43,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T12:00:00Z"
@@ -5429,7 +5510,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T00:27:32+00:00",
    "episode_started_utc": "2026-12-24T20:00:00Z",
-   "candles_since_start": 42,
+   "candles_since_start": 43,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T12:00:00Z"
@@ -5450,7 +5531,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-25T08:27:33+00:00",
    "episode_started_utc": "2026-12-25T04:00:00Z",
-   "candles_since_start": 40,
+   "candles_since_start": 41,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-25T16:00:00Z"
@@ -5492,7 +5573,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 36,
+   "candles_since_start": 37,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -5513,7 +5594,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 36,
+   "candles_since_start": 37,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -5534,7 +5615,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 36,
+   "candles_since_start": 37,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -5555,7 +5636,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 36,
+   "candles_since_start": 37,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T12:00:00Z"
@@ -5576,7 +5657,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T00:21:43+00:00",
    "episode_started_utc": "2026-12-25T20:00:00Z",
-   "candles_since_start": 36,
+   "candles_since_start": 37,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T00:00:00Z"
@@ -5618,7 +5699,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T04:27:33+00:00",
    "episode_started_utc": "2026-12-26T00:00:00Z",
-   "candles_since_start": 35,
+   "candles_since_start": 36,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T04:00:00Z"
@@ -5639,7 +5720,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T04:27:33+00:00",
    "episode_started_utc": "2026-12-26T00:00:00Z",
-   "candles_since_start": 35,
+   "candles_since_start": 36,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-28T00:00:00Z"
@@ -5660,7 +5741,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T16:27:09+00:00",
    "episode_started_utc": "2026-12-26T12:00:00Z",
-   "candles_since_start": 32,
+   "candles_since_start": 33,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T16:00:00Z"
@@ -5681,7 +5762,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T16:27:09+00:00",
    "episode_started_utc": "2026-12-26T12:00:00Z",
-   "candles_since_start": 32,
+   "candles_since_start": 33,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-27T08:00:00Z"
@@ -5702,7 +5783,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T20:16:11+00:00",
    "episode_started_utc": "2026-12-26T16:00:00Z",
-   "candles_since_start": 31,
+   "candles_since_start": 32,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-26T20:00:00Z"
@@ -5723,7 +5804,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-26T20:16:11+00:00",
    "episode_started_utc": "2026-12-26T16:00:00Z",
-   "candles_since_start": 31,
+   "candles_since_start": 32,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -5765,7 +5846,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 30,
+   "candles_since_start": 31,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -5786,7 +5867,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 30,
+   "candles_since_start": 31,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -5807,7 +5888,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T00:27:25+00:00",
    "episode_started_utc": "2026-12-26T20:00:00Z",
-   "candles_since_start": 30,
+   "candles_since_start": 31,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T00:00:00Z"
@@ -5828,7 +5909,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T04:27:16+00:00",
    "episode_started_utc": "2026-12-27T00:00:00Z",
-   "candles_since_start": 29,
+   "candles_since_start": 30,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-27T08:00:00Z"
@@ -5849,7 +5930,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T04:27:16+00:00",
    "episode_started_utc": "2026-12-27T00:00:00Z",
-   "candles_since_start": 29,
+   "candles_since_start": 30,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -5870,7 +5951,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T04:27:16+00:00",
    "episode_started_utc": "2026-12-27T00:00:00Z",
-   "candles_since_start": 29,
+   "candles_since_start": 30,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -5891,7 +5972,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-28T00:00:00Z"
@@ -5912,7 +5993,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T12:00:00Z"
@@ -5933,7 +6014,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -5954,7 +6035,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T12:00:00Z"
@@ -5975,7 +6056,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -5996,7 +6077,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -6017,7 +6098,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-27T16:00:00Z"
@@ -6038,7 +6119,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-28T04:00:00Z"
@@ -6059,7 +6140,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T12:27:05+00:00",
    "episode_started_utc": "2026-12-27T08:00:00Z",
-   "candles_since_start": 27,
+   "candles_since_start": 28,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T12:00:00Z"
@@ -6080,7 +6161,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-27T16:00:00Z"
@@ -6101,7 +6182,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -6122,7 +6203,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -6143,7 +6224,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -6164,7 +6245,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-28T04:00:00Z"
@@ -6185,7 +6266,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T16:27:29+00:00",
    "episode_started_utc": "2026-12-27T12:00:00Z",
-   "candles_since_start": 26,
+   "candles_since_start": 27,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -6206,7 +6287,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T20:27:16+00:00",
    "episode_started_utc": "2026-12-27T16:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -6227,7 +6308,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T20:27:16+00:00",
    "episode_started_utc": "2026-12-27T16:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-27T20:00:00Z"
@@ -6248,7 +6329,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-27T20:27:16+00:00",
    "episode_started_utc": "2026-12-27T16:00:00Z",
-   "candles_since_start": 25,
+   "candles_since_start": 26,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-28T04:00:00Z"
@@ -6269,7 +6350,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-28T00:27:09+00:00",
    "episode_started_utc": "2026-12-27T20:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-28T04:00:00Z"
@@ -6290,7 +6371,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-28T00:27:09+00:00",
    "episode_started_utc": "2026-12-27T20:00:00Z",
-   "candles_since_start": 24,
+   "candles_since_start": 25,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-28T04:00:00Z"
@@ -6332,7 +6413,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T00:27:58+00:00",
    "episode_started_utc": "2026-12-28T20:00:00Z",
-   "candles_since_start": 18,
+   "candles_since_start": 19,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-29T00:00:00Z"
@@ -6353,7 +6434,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T00:27:58+00:00",
    "episode_started_utc": "2026-12-28T20:00:00Z",
-   "candles_since_start": 18,
+   "candles_since_start": 19,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-29T00:00:00Z"
@@ -6374,7 +6455,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T00:27:58+00:00",
    "episode_started_utc": "2026-12-28T20:00:00Z",
-   "candles_since_start": 18,
+   "candles_since_start": 19,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-29T12:00:00Z"
@@ -6395,7 +6476,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T04:27:15+00:00",
    "episode_started_utc": "2026-12-29T00:00:00Z",
-   "candles_since_start": 17,
+   "candles_since_start": 18,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-29T16:00:00Z"
@@ -6416,7 +6497,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T04:27:15+00:00",
    "episode_started_utc": "2026-12-29T00:00:00Z",
-   "candles_since_start": 17,
+   "candles_since_start": 18,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-29T04:00:00Z"
@@ -6437,7 +6518,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T08:50:25+00:00",
    "episode_started_utc": "2026-12-29T04:00:00Z",
-   "candles_since_start": 16,
+   "candles_since_start": 17,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-29T08:00:00Z"
@@ -6458,7 +6539,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T16:27:08+00:00",
    "episode_started_utc": "2026-12-29T12:00:00Z",
-   "candles_since_start": 14,
+   "candles_since_start": 15,
    "status": "ended",
    "reason": "window_elapsed",
    "ended_candle_utc": "2026-12-31T04:00:00Z"
@@ -6479,7 +6560,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-29T20:27:15+00:00",
    "episode_started_utc": "2026-12-29T16:00:00Z",
-   "candles_since_start": 13,
+   "candles_since_start": 14,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-30T00:00:00Z"
@@ -6500,7 +6581,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-30T08:27:37+00:00",
    "episode_started_utc": "2026-12-30T04:00:00Z",
-   "candles_since_start": 10,
+   "candles_since_start": 11,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-30T16:00:00Z"
@@ -6521,7 +6602,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-30T08:27:37+00:00",
    "episode_started_utc": "2026-12-30T04:00:00Z",
-   "candles_since_start": 10,
+   "candles_since_start": 11,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-30T16:00:00Z"
@@ -6542,7 +6623,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-30T08:27:37+00:00",
    "episode_started_utc": "2026-12-30T04:00:00Z",
-   "candles_since_start": 10,
+   "candles_since_start": 11,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-30T16:00:00Z"
@@ -6605,7 +6686,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T00:27:43+00:00",
    "episode_started_utc": "2026-12-30T20:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-31T00:00:00Z"
@@ -6626,7 +6707,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T00:27:43+00:00",
    "episode_started_utc": "2026-12-30T20:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-31T12:00:00Z"
@@ -6647,7 +6728,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T00:27:43+00:00",
    "episode_started_utc": "2026-12-30T20:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "became_signal",
    "ended_candle_utc": "2026-12-31T00:00:00Z"
@@ -6668,7 +6749,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T00:27:43+00:00",
    "episode_started_utc": "2026-12-30T20:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "closed_below_stop",
    "ended_candle_utc": "2026-12-31T16:00:00Z"
@@ -6689,7 +6770,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T00:27:43+00:00",
    "episode_started_utc": "2026-12-30T20:00:00Z",
-   "candles_since_start": 6,
+   "candles_since_start": 7,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-31T16:00:00Z"
@@ -6710,7 +6791,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T04:27:26+00:00",
    "episode_started_utc": "2026-12-31T00:00:00Z",
-   "candles_since_start": 5,
+   "candles_since_start": 6,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-31T08:00:00Z"
@@ -6731,7 +6812,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T04:27:26+00:00",
    "episode_started_utc": "2026-12-31T00:00:00Z",
-   "candles_since_start": 5,
+   "candles_since_start": 6,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-31T04:00:00Z"
@@ -6752,7 +6833,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T08:27:17+00:00",
    "episode_started_utc": "2026-12-31T04:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-31T12:00:00Z"
@@ -6773,7 +6854,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T08:27:17+00:00",
    "episode_started_utc": "2026-12-31T04:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-31T12:00:00Z"
@@ -6794,7 +6875,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T08:27:17+00:00",
    "episode_started_utc": "2026-12-31T04:00:00Z",
-   "candles_since_start": 4,
+   "candles_since_start": 5,
    "status": "ended",
    "reason": "invalidated",
    "ended_candle_utc": "2026-12-31T12:00:00Z"
@@ -6815,7 +6896,7 @@
    "high_risk": "False",
    "detected_at_utc": "2026-12-31T20:27:24+00:00",
    "episode_started_utc": "2026-12-31T16:00:00Z",
-   "candles_since_start": 1,
+   "candles_since_start": 2,
    "status": "ended",
    "reason": "conditions_ended",
    "ended_candle_utc": "2026-12-31T20:00:00Z"
@@ -10079,9 +10160,11 @@
   }
  ],
  "run_stats": {
-  "journal_added": {},
-  "episodes_ended_new": 4,
-  "notifications_queued": 0,
+  "journal_added": {
+   "live_new": 1
+  },
+  "episodes_ended_new": 0,
+  "notifications_queued": 1,
   "notifications_sent": 0,
   "full_history_report": true
  }
